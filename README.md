@@ -46,3 +46,54 @@ print(env.mean_flow, env.total_reward)
 source runs/legacy_20261217_01/env.sh
 "$PYTHON" -B -m tests.compare_legacy
 ```
+
+## P2 异构图模型
+
+在项目根目录运行以下命令。使用 Python 3.10 以上、PyTorch 2.x 和 NumPy。本机脚本优先用 BMF_PYTHON 指定的解释器，然后检查系统 Python，最后尝试 P0 运行环境。仅运行 P1 可继续使用原来的标准库接口。
+
+```bash
+bash p2.sh test
+bash p2.sh
+```
+
+第二条命令按 [P2 配置](configs/p2.json) 在新的 runs/p2_时间戳 目录内生成小批量诊断和三个完整回合。可用 `--config 路径 --out 新目录 --device cuda` 指定参数。使用 CUDA 时请将 BMF_PYTHON 设为可见 GPU 的 PyTorch 解释器。默认 CPU 单线程。已有目录不会被覆盖。首次验收结果见 [研究记录](RESEARCH_PROGRESS.md#p2-001)。
+
+### 模型接口
+
+```python
+import torch
+from src.env import Simulator, synthetic
+from src.graph import build, shortlist
+from src.models import BMFHGT
+
+obs = Simulator(synthetic(30, 8, 27201)).observe()
+graph = build(obs, shortlist(obs, limit=8))
+saved = torch.load("runs/p2_001/p2_smoke.pt", map_location="cpu", weights_only=True)
+model = BMFHGT(**saved["config"]["model"]).eval()
+model.load_state_dict(saved["model"])
+with torch.inference_mode():
+    output = model(graph)
+    candidates = [graph.actions[i] for i in output.topk(2).tolist()]
+print(candidates)
+```
+
+- `build(obs)` 保留所有合法动作。传入显式候选时保留其顺序，对不可行项保留位置并将 scores 和 logits 设为负无穷。禁止重复动作。没有合法候选时 topk 返回空索引，此时不要对整个 logits 做 softmax。验收用 shortlist 优先保留名义上传、执行和下载总时间最短的动作，平局按动作编号。单候选直接执行。
+- `model([g1,g2])` 以互不连通的图做一次共享编码，按图返回输出。也可先调用 `h, = model.encode([graph])`，再调用 `model.score(graph,h)`。候选变化时仅在观测与节点编号完全一致的条件下复用 h。GPU 运行需将模型和图一并迁移到同一设备。
+- `scores` 是未中心化的动作收益分数，越大越好。在同状态内减均值后与反事实相对收益对齐。`logits` 是独立策略头，`state_value` 是标量状态价值头。两者在 P2 仅检查了梯度和数值，未参与小批量价值拟合。P2 的样例权重不宜用于生产决策或正式算法比较。
+- `direction` 支持 both、forward、reverse、none，控制动作残差的传播方向。none 保留查询与全图交叉注意力。`edge_features=false` 关闭关系注意力中的机制特征项，保留关系类型与节点、动作特征。消融效果需要后续按相同预算分别训练。
+
+### 图和消息传播
+
+计算任务、制造任务、物流任务及三类对应资源分别使用类型编码。节点特征共 16 维，含可见任务状态、名义工时、资源能力与排队信息。前向关系包含 9 种任务前序、3 种兼容和 3 种实际占用，反向边各有独立类型。共预留 30 种有向关系。共享资源以节点连接。8 维边特征包含名义通信和执行时间、等待差、队列或前驱状态。10 维动作特征含上传、执行、下载、排队、相对本地执行的局部启动收益、后续名义路径等。局部启动收益取直接后继中的最大值，仅为近似特征。
+
+共享编码器按节点类型投影 Q/K/V、按关系与头映射键和值，使用稀疏边索引按目标节点归一化，再经过类型输出投影、残差、归一化和前馈层。动作分支为每个候选仅向任务和 CPU 端点注入标记。注意力使用共享表示和动作残差，值投影只使用残差。正向、反向消息各自归一化，门控融合后累加。最后由动作查询对全图条件表示做交叉注意力读出。按图、按候选块处理，默认每块最多 8 个动作。
+
+### 复核已保存的回合
+
+```bash
+source runs/legacy_20261217_01/env.sh
+"$PYTHON" -B -m tests.check_p2 runs/p2_001
+(cd runs/p2_001 && sha256sum -c SHA256SUMS)
+```
+
+使用 CUDA 版解释器执行 `python -m tests.check_p2 runs/p2_001 --cuda` 可追加 CPU/GPU 对照。回放核对每步合法候选、排序、已记录的前瞻成本所对应的决策、奖励及任务轨迹。各回合从有多个候选的决策中取首、中、末各一个状态重新评分。
