@@ -1,0 +1,11 @@
+{
+  "scales": [[30, 8], [60, 16], [120, 32], [240, 64]],
+  "loads": [45, 100, 250],
+  "seeds": [17101, 17102, 17103],
+  "policies": ["local_first", "shortest"],
+  "parameters": {
+    "local_speed": 3, "edge_speed": 8,
+    "up_rate": 10, "down_rate": 20, "latency": 0,
+    "upload": 18, "download": 3, "jitter": 150
+  }
+}
