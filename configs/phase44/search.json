@@ -1,0 +1,5 @@
+{
+  "iterations":8,"width":2,"exploration":0.7,"temperature":0.05,
+  "variants":{"roll1":[1,false,false],"roll3":[3,false,false],"roll5":[5,false,false],
+              "prior3":[3,true,false],"leaf3":[3,false,true],"both3":[3,true,true]}
+}
