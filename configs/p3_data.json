@@ -1,0 +1,12 @@
+{
+  "version": "P3-synthetic-v1",
+  "scales": [[10,4],[20,6],[30,8]],
+  "loads": [45,100,250],
+  "pool": 8,
+  "behavior": [0.5, 0.3, 0.2],
+  "splits": {
+    "train": [310000, 54],
+    "validation": [320000, 3],
+    "test": [330000, 20]
+  }
+}

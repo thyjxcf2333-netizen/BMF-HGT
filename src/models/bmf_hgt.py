@@ -125,7 +125,7 @@ class FeedbackLayer(nn.Module):
         fwd, rev = self.attention(layout,h+delta,delta,separate=True,edge_features=edge_features)
         if direction == "both":
             inputs = torch.cat([h.expand_as(delta), fwd, rev,
-                                query[:,None,:].expand_as(delta)],-1)
+                                (query if query.ndim == 3 else query[:,None,:]).expand_as(delta)],-1)
             gate = self.gate(inputs).sigmoid()
             msg = gate*fwd + (1-gate)*rev
         else:
