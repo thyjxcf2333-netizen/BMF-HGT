@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.pt
+*.pth
+*.npy
+*.safetensors
+*.zip
+/runs/
+/BMF-HGT算法开发与实验/BMF_HGT_原始工程与文献资料/
+/BMF-HGT算法开发与实验/提示词.txt
