@@ -1,0 +1,47 @@
+{
+  "model": {
+    "hidden": 96,
+    "heads": 4,
+    "layers": 3,
+    "propagation": 2,
+    "dropout": 0.1,
+    "chunk_size": 8,
+    "direction": "both",
+    "edge_features": true
+  },
+  "seeds": [
+    301,
+    302,
+    303,
+    304,
+    305
+  ],
+  "supervised": {
+    "epochs": 3,
+    "batch": 16,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "clip": 1.0,
+    "rank_weight": 0.5,
+    "temperature": 0.5,
+    "unit": 10.0
+  },
+  "rl": {
+    "rounds": 16,
+    "parallel": 16,
+    "batch": 32,
+    "unit": 10.0,
+    "clip": 1.0,
+    "ppo_lr": 0.0001,
+    "ppo_clip": 0.2,
+    "gae": 0.95,
+    "entropy": 0.01,
+    "ppo_passes": 2,
+    "dqn_lr": 0.0002,
+    "replay": 3000,
+    "updates": 10,
+    "target_interval": 25,
+    "epsilon_floor": 0.1,
+    "dyna_extra": 5
+  }
+}
