@@ -7,3 +7,4 @@
 | 441 | `5fc39089660e67cc709e285e54dce4d41caf2ba4` | [原始数据](runs/phase44/441) | `runs/phase44_backups/441-v1.tar` | `4a11c260cdd625c709fb3b848fb209bc0b61d91d2e4a1d858ef8ce16528b259b` |
 | 442 | `4d66e1f0e35ffa66e74253982c9b930bdbecc50f` | [原始数据](runs/phase44/442) | `runs/phase44_backups/442-v1.tar` | `f0f957f5dbd8a994e15773b44c90ec85de8c5a3d947ba052a7f1e154c743fe31` |
 | 443 | `d7aad498f3afd66643fa70157664ec547147bc6d` | [原始数据](runs/phase44/443) | `runs/phase44_backups/443-v1.tar` | `aaad3b4a9832a7abde9d1ba5373b51110068377a7e8f96b68cbf2941589df1d2` |
+| 444 | `74d670dc38ac0b93c892bee2ceabeba31e4687c7` | [原始数据](runs/phase44/444) | `runs/phase44_backups/444-v1.tar` | `2cc5d682043ae583d2ef7212aca650f42f960fec3adbcbdf2797fe3edec3c0fc` |

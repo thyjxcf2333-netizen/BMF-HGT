@@ -1,0 +1,8 @@
+{
+  "seed":44401,"methods":["gnn","rel","hgt","bmf"],
+  "model":{"hidden":24,"heads":3,"layers":2,"propagation":2,"dropout":0.1,"chunk_size":8},
+  "supervised":{"epochs":3,"batch":32,"lr":0.0003,"weight_decay":0.0001,"clip":1.0,"rank_weight":0.5,"temperature":0.5,"unit":10.0},
+  "labels":{"train":[[100,"A",444101],[100,"A",444102],[300,"B",444103]],"validation":[[100,"A",444201],[300,"B",444202]],"per_train":96,"per_validation":40},
+  "rl":{"rounds":8,"parallel":4,"n":32,"start":445101,"batch":64,"unit":10.0,"clip":1.0,"ppo_lr":0.00005,"ppo_clip":0.2,"gae":0.95,"entropy":0.01,"ppo_passes":2,"dqn_lr":0.0002,"replay":3000,"updates":8,"target_interval":12,"epsilon_floor":0.1,"dyna_extra":0},
+  "validation":445301
+}
