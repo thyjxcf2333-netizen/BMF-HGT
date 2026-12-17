@@ -24,13 +24,14 @@ class TestBatch(unittest.TestCase):
             self.targets.append(torch.tensor([rollout(obs,a)[0] for a in pool]))
         self.net = BMFHGT(hidden=16,heads=2,layers=2,dropout=0.)
 
-    def test_batch_outputs_and_gradients(self):
-        y = self.net(self.gs)
+    def check_batch(self, device):
+        self.net.to(device)
+        y = self.net([g.to(device) for g in self.gs])
         loss = sum(v.scores.square().mean() for v in y)
         loss.backward()
         grads = {k:p.grad.clone() for k,p in self.net.named_parameters() if p.grad is not None}
         self.net.zero_grad()
-        out = Batch(self.gs,"cpu")(self.net)
+        out = Batch(self.gs,device)(self.net)
         torch.testing.assert_close(out.score[out.mask],torch.cat([v.scores for v in y]))
         torch.testing.assert_close(out.policy[out.mask],torch.cat([v.logits for v in y]))
         torch.testing.assert_close(out.value,torch.stack([v.state_value for v in y]))
@@ -38,6 +39,13 @@ class TestBatch(unittest.TestCase):
         for k,p in self.net.named_parameters():
             if k in grads:
                 torch.testing.assert_close(p.grad,grads[k],atol=1e-5,rtol=1e-4)
+
+    def test_batch_outputs_and_gradients(self):
+        self.check_batch("cpu")
+
+    @unittest.skipUnless(torch.cuda.is_available(),"requires CUDA")
+    def test_cuda_batch_outputs_and_gradients(self):
+        self.check_batch("cuda:0")
 
     def test_masked_loss(self):
         b = Batch(self.gs,"cpu")
@@ -100,3 +108,50 @@ class TestRL(unittest.TestCase):
                         for a,b in zip(left,right):
                             self.assertEqual(a[1:3],b[1:3])
                             torch.testing.assert_close(a[0].x,b[0].x)
+
+    def test_resume_matches_uninterrupted_training(self):
+        """Interrupt after round one and check RNG, trajectory, replay and weights."""
+        from contextlib import redirect_stdout
+        from hashlib import sha256
+        from io import StringIO
+        import json
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        from src import rl
+
+        cfg = json.loads(Path("configs/p3.json").read_text())
+        cfg["model"].update(hidden=16,heads=2,layers=1,propagation=1)
+        cfg["rl"].update(rounds=2,parallel=2,batch=8,updates=1,dyna_extra=1,
+                         ppo_passes=1,target_interval=3)
+        split = dict(scales=[[4,2]],loads=[100],pool=8,splits={
+            "train":[1,4],"validation":[21,1],"test":[41,1]})
+        raw = json.dumps(dict(config=split,specs=split_specs(split))).encode()
+        index = json.dumps(dict(manifest_sha=sha256(raw).hexdigest()))
+
+        def interrupt(*args):
+            rl_log(*args)
+            raise InterruptedError("test interruption")
+
+        rl_log = rl.log
+        with TemporaryDirectory() as tmp, redirect_stdout(StringIO()):
+            full, resumed = Path(tmp)/"full",Path(tmp)/"resumed"
+            for root in (full,resumed):
+                data = root/"data"
+                data.mkdir(parents=True)
+                (data/"manifest.json").write_bytes(raw)
+                (data/"index.json").write_text(index)
+            for branch in ("ppo_scratch","dyna"):
+                args = (cfg,31,branch,torch.device("cpu"))
+                rl.train(full,*args)
+                with patch.object(rl,"log",interrupt), self.assertRaises(InterruptedError):
+                    rl.train(resumed,*args)
+                rl.train(resumed,*args,resume=True)
+                a,b = (root/f"{branch}_31" for root in (full,resumed))
+                self.assertEqual((a/"train_2.json").read_bytes(),(b/"train_2.json").read_bytes())
+                x,y = (torch.load(d/"last.pt",weights_only=True,map_location="cpu") for d in (a,b))
+                for key in ("model","optimizer","cpu_rng","total","model_total","updates"):
+                    torch.testing.assert_close(x[key],y[key],rtol=0,atol=0)
+                if branch=="dyna":
+                    for key in ("head","target","target_head"):
+                        torch.testing.assert_close(x[key],y[key],rtol=0,atol=0)

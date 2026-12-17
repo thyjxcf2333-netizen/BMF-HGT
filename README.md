@@ -97,3 +97,44 @@ source runs/legacy_20261217_01/env.sh
 ```
 
 使用 CUDA 版解释器执行 `python -m tests.check_p2 runs/p2_001 --cuda` 可追加 CPU/GPU 对照。回放核对每步合法候选、排序、已记录的前瞻成本所对应的决策、奖励及任务轨迹。各回合从有多个候选的决策中取首、中、末各一个状态重新评分。
+
+## P3 反事实训练与强化学习对照
+
+本轮结果见 [P3-001 验证报告](reports/P3-001.md)、[性能图](reports/p3_001/validation.png) 和 [进度记录](RESEARCH_PROGRESS.md#p3-001)。原始数据、训练日志、验证轨迹和权重保存在本机 `runs/p3_001/`。测试集只登记实例编号。
+
+### 查看和核验已有结果
+
+在项目根目录执行。报告脚本仅需 Python 3.10+ 标准库。绘图使用 Matplotlib 和 Noto Sans CJK，可用 `--font` 指定其他中文字体文件。回放需要 PyTorch 和 NumPy。
+
+```bash
+python3 scripts/p3_report.py runs/p3_001
+python3 scripts/p3_plot.py runs/p3_001/report
+(cd runs/p3_001 && sha256sum -c ../../reports/p3_001/checkpoints.sha256)
+python3 -B -m tests.check_p3 runs/p3_001
+```
+
+- `report/summary.csv` 给出完整回合平均流动时间，越低越好。增益百分比以同类规则为基准，正值表示耗时降低。置信区间按实例重采样，单位为时间刻。种子间波动另列。
+- `by_seed.csv` 和 `paired.csv` 可分别查看每个训练种子和每个验证实例的结果。`ranking.csv` 是 L0 验证集选轮后的离线排序表现，`first_difference.csv` 记录两个 Top-2 策略首次分歧时的预测收益和最终整回合收益。
+- `rl_progress.csv`、`rl_budget.csv` 给出强化学习的验证曲线、环境交互、模型生成经验、更新次数与计时。`data.csv` 汇总数据覆盖范围。原始曲线见每个方法目录的 `curve.jsonl`。
+- 训练期间可在所有 L0 回合验证完成后指定 `--partial` 查看已完成的强化学习分支，结果只写入 `interim/`，各方法种子数可能不同。
+- 回放检查在 CPU 上读取每个方法的最佳和最后权重，重放验证动作、奖励与完成时间，从每个模型回合中抽查首、中、末多候选状态的分数。单元测试继续使用 `bash p2.sh test`。
+
+### 复现实验
+
+使用已安装 PyTorch、NumPy 的 Python 解释器。下例按原始 [数据划分](configs/p3_data.json) 和 [训练配置](configs/p3.json) 在新目录顺序运行，L0 批大小 32，强化学习批大小 64。Linux 监控程序在启动时检查 6 GiB 可用内存余量，运行时若低于 3 GiB 仅停止该子进程。CUDA 限制每个训练进程的分配器使用设备总显存的 42%。无 GPU 可将设备改为 `cpu`。
+
+```bash
+set -e
+PYTHON="${BMF_PYTHON:-python3}"
+run="runs/p3_$(date +%Y%m%d_%H%M%S)"
+device=cuda:0
+seeds=(301 302 303 304 305)
+mkdir "$run"
+"$PYTHON" -B -m src.data.counterfactual --out "$run/data" --workers 8 > "$run/generate.log" 2>&1
+"$PYTHON" -B -m src.memory_guard "$run/train_memory.csv" src.train --root "$run" --device "$device" > "$run/train.log" 2>&1
+"$PYTHON" -B -m src.memory_guard "$run/eval_memory.csv" src.evaluate --root "$run" --device "$device" --seeds "${seeds[@]}" > "$run/eval.log" 2>&1
+"$PYTHON" -B -m src.memory_guard "$run/rl_memory.csv" src.rl --root "$run" --device "$device" --seeds "${seeds[@]}" > "$run/rl.log" 2>&1
+python3 scripts/p3_report.py "$run"
+```
+
+恢复时指向原运行目录，沿用原源码、配置、数据和设备，只重启中断的步骤。另取新的内存记录文件和日志名，给 `src.train` 或 `src.rl` 加 `--resume`，可用 `--seeds` 指定未完成种子。L0 每轮保存，强化学习在第 1、8、16 轮验证并保存，恢复时会重做上次检查点之后的训练。评估程序自动跳过已有汇总的回合组。已完成数据生成后请保留原始 `data/index.json`，重新生成会改变计时与文件摘要。

@@ -48,3 +48,14 @@
 [环境和源码摘要](runs/p2_001/run.json) · [训练标签](runs/p2_001/labels.jsonl) · [拟合曲线](runs/p2_001/fit.csv) · [完整回合](runs/p2_001/episodes.csv) · [测试](runs/p2_001/tests.log) · [回放](runs/p2_001/replay.log) · [显卡核对](runs/p2_001/cuda.log) · [哈希清单](runs/p2_001/SHA256SUMS)
 
 检查点为 runs/p2_001/p2_smoke.pt，SHA-256 为 `d6a4888af8f426ee5df50c7526b4b975f8888f34128e811947269a9edc6291a3`。运行记录和权重仅在本地保存，未纳入普通 Git，也没有远程推送。
+
+## P3-001
+
+2026-12-17。阶段标签 `p3-training-v1`。本次使用 P1-synthetic-v1 和 P2 网络，新增 [P3-synthetic-v1 数据配置](configs/p3_data.json)、[训练配置](configs/p3.json) 及 301 至 305 五个训练种子。实验方法、性能图、对照和限制见 [P3-001 验证报告](reports/P3-001.md)。
+
+- 数据生成及 L0 代码为 `6b36203b1499e08319dc81d5cc12de07ff7fd811`。数据生成在该次提交前执行，index 中的 HEAD 仍为 P2 的 `b7d68c74f26e1b98589905804456b5cb83e67503`。已逐文件核对 manifest 中的生成器、候选构造和仿真源码摘要与 6b36203 一致。清单 SHA-256 为 `79c2684e7d1e27135bac07acd17d125355bfa1e8b01574cd23ffc146df93d0d9`。
+- 在线验证与资源监视为 `cbb11248374ea216a117aaeff643429dcd9ae030`，强化学习为 `cdd97c2cfb8b841bc5a33a475a9448bc092854ef`。个别运行的 git status 包括当时在写的评估、报告或测试文件。训练源码摘要见每个运行目录的 run.json，强化学习另记评估器、算法代码和初始化权重摘要。
+- 主训练环境为 Python 3.10.12、PyTorch 2.10.0+cu128、NVIDIA GeForce RTX 5090。L0 使用已完成的原批大小 32 的五个种子，强化学习批大小 64。首次未指定 CUDA 设备编号的启动失败，随后用 cuda:0 完成。另一个仿真关闭后继续原始方案，已中止的低内存试跑 runs/p3_002 未计入任何对照。
+- 本地 [原始数据](runs/p3_001/data)、[L0 训练日志](runs/p3_001/train_cuda0.log)、[整回合验证](runs/p3_001/online)、[强化学习 301](runs/p3_001/rl.log)、[强化学习 302 至 305](runs/p3_001/rl_more.log) 和 [汇总](runs/p3_001/report) 均留在运行目录。权重路径为 `runs/p3_001/<方法>_<种子>/{best,last}.pt`，方法包括 l0、ppo_init、ppo_scratch、ddqn、ddqn_extra、dyna。逐文件 SHA-256 见[检查点清单](reports/p3_001/checkpoints.sha256)。原始轨迹、数据和权重未纳入普通 Git。
+- 5 组 L0 和 25 组强化学习均已完成。训练汇总重新核对数据哈希、分组、批大小、训练实例顺序、奖励与回合指标。CPU 环境通过 36 项测试并跳过 2 项 CUDA 测试，GPU 环境 38 项全部通过，含 PPO 和 Dyna 小规模断点恢复。CPU 重载 60 个检查点并回放 999 个验证回合，39,960 次动作的候选、奖励和完工结果与记录一致。抽查 2,835 个状态的评分，最大绝对误差 9.54×10⁻⁷。详见 [回放](runs/p3_001/replay.log) 和 [GPU 测试](runs/p3_001/tests_gpu.log)。
+- 规则 Top-2 平均流动时间 54.448，L0 Top-2 为 54.633。L0 直选均值 55.269，较规则直选的 55.541 降低 0.49%，配对区间跨零。预训练 PPO 优于从零训练，但低于规则直选的表现。Dyna 仅比相同更新次数的 DDQN 少 0.017 刻。尚无稳定优于同类基准的结论。下一步优先复核局部估值与回合收益偏差，保留两类规则基线和未运行的测试集。

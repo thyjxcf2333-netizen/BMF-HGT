@@ -1,0 +1,3 @@
+split,instances,states,decisions,candidates,over_two,rule_can_improve,capped,rule,lookahead,explore
+train,486,12330,19440,36953,5036,1540,429,9730,5849,3861
+validation,27,696,1080,2157,301,112,30,528,338,214
