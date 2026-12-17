@@ -1,0 +1,13 @@
+{
+  "version":"44-synth-v1",
+  "orders":[100,300,600,1000,2000],
+  "modes":["A","B"],
+  "levels":["C1","C2","C3","C4"],
+  "seeds":[442001,442002,442003,442004,442005],
+  "extra":[442006,442007,442008,442009,442010],
+  "stress":[442011],
+  "load":20,"stations":8,"agvs":2,"base_edge":2,
+  "work":[10,26],"jitter":150,"pool":8,
+  "local_speed":[3,4],"edge_speed":[8,9],
+  "hot_local":[2,4],"hot_edge":[6,12]
+}
