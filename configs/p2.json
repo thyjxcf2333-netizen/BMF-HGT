@@ -1,0 +1,29 @@
+{
+  "model": {
+    "hidden": 96,
+    "heads": 4,
+    "layers": 3,
+    "propagation": 2,
+    "dropout": 0.1,
+    "chunk_size": 8,
+    "direction": "both",
+    "edge_features": true
+  },
+  "seed": 27001,
+  "pool": 8,
+  "top_k": 2,
+  "smoke": {
+    "orders": 10,
+    "stations": 4,
+    "first_seed": 27100,
+    "states": 8,
+    "steps": 24,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "clip": 1.0,
+    "temperature": 0.5,
+    "ranking_weight": 0.5,
+    "time_unit": 10.0
+  },
+  "episodes": [[30, 8, 27201], [60, 16, 27202], [120, 32, 27203]]
+}
