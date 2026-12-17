@@ -1,0 +1,7 @@
+# 版本与恢复记录
+
+基线分支 master 保留在 p3-training-v1，提交 5fc39089660e67cc709e285e54dce4d41caf2ba4。本轮独立分支 phase-4.4-large-scale。既有标签 baseline-v2.1、p1-simulator-v1、p2-hgt-v1、p3-training-v1 均保留。代码从对应阶段标签新建恢复分支，运行记录见下表。归档在同机独立目录，未做异地推送。先验证 tar 文件摘要，在空目录解包，进入对应阶段目录运行 sha256sum -c SHA256SUMS。每个归档所列 HEAD 是封存前的版本，若运行时有未提交源码则以下文的阶段标签及运行清单为准。
+
+| 阶段 | 封存前 HEAD | 运行目录 | 本地备份 | SHA-256 |
+|---|---|---|---|---|
+| 441 | `5fc39089660e67cc709e285e54dce4d41caf2ba4` | [原始数据](runs/phase44/441) | `runs/phase44_backups/441-v1.tar` | `4a11c260cdd625c709fb3b848fb209bc0b61d91d2e4a1d858ef8ce16528b259b` |
