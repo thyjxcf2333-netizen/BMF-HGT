@@ -67,3 +67,4 @@
 - 443 · phase-443-longterm。基于 d7aad49 及本阶段诊断脚本，P3 五种子 129 个分歧对，516 条真实分支。36 对失败样本在统一最短后续下 25 对首动作已反向。[诊断报告](reports/phase44/长期制造收益偏差诊断报告.md)。
 - 444 · phase-444-hgt。基于 74d670d，源码摘要在 444/learning_meta.json。种子 44401，四网络各训练一次，1,152 个训练状态与 320 个验证状态，100 个独立执行的学习策略回合。[结构验证与结果](reports/phase44/HGT结构验证.md)。权重在 runs/phase44/444/{gnn,rel,hgt,bmf}/last.pt，独立叶值在 bmf/leaf.pt，逐文件摘要见各阶段 SHA256SUMS。
 - 445 · phase-445-ppo。基于 48736de 的 BMF 末轮，单种子 44401，3,584 次交互。[PPO 融合验证](reports/phase44/PPO融合验证.md)。权重 runs/phase44/445/ppo/last.pt，含预训练摘要。
+- 446 · phase-446-ddqn。6a12d31，单种子 44401，3,584 次交互、64 次更新。权重 runs/phase44/446/ddqn/last.pt。[Double DQN 对照](reports/phase44/DoubleDQN验证.md)。
