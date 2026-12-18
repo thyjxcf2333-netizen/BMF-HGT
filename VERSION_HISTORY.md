@@ -11,3 +11,23 @@
 | 445 | `48736de4c8e9570d6ab97da076e4376e173c1529` | [原始数据](runs/phase44/445) | `runs/phase44_backups/445-v1.tar` | `e5b53e54fd69fbc0dc4fe81373a8d3c27e09a9a544fb64c3cfb0ff0a671040b9` |
 | 446 | `6a12d31df84b9fc122b9d88350e4f05a95b092dc` | [原始数据](runs/phase44/446) | `runs/phase44_backups/446-v1.tar` | `8f62134c210ce147ad9cd61b1da1eca6650f21494a1471bfafc35ea3223e56b3` |
 | 447 | `abb0eff920622fda22e04794b6be563e07d2608a` | [原始数据](runs/phase44/447) | `runs/phase44_backups/447-v1.tar` | `625785a420c204ab20e3f891b11fd4a92fb29cabe52e31d6c053c9f55805d980` |
+| 448 | `fb69044f97575f4ab503e99a35c219456ec66d0d` | [原始数据](runs/phase44/448) | `runs/phase44_backups/448-v1.tar` | `94ed43114f2393d0f997f74e3f9710dbba7aeb05c6760797af650d7e1d01a12c` |
+
+## 实验与代码的对应关系
+
+| 阶段 | 恢复标签 / 提交 | 主要内容 |
+|---|---|---|
+| 441 | phase-441-audit · 4d1d9d4eb6d8ab113de6c3846161e84bdf952414 | P1 核验和历史结果复算 |
+| 442 | phase-442-complexity · d7aad498f3afd66643fa70157664ec547147bc6d | 场景代码检查点 4d66e1f，标签另含矩阵统计 |
+| 443 | phase-443-longterm · 74d670dc38ac0b93c892bee2ceabeba31e4687c7 | 516 条分歧干预分支 |
+| 444 | phase-444-hgt · 48736de4c8e9570d6ab97da076e4376e173c1529 | 四种网络及 BMF 叶值 |
+| 445 | phase-445-ppo · 6a12d31df84b9fc122b9d88350e4f05a95b092dc | 预训练 PPO |
+| 446 | phase-446-ddqn · abb0eff920622fda22e04794b6be563e07d2608a | 同交互量 DDQN |
+| 447 | phase-447-mcts · 16ad5072aaf6742325bdbce6ba6cdee8258cf532 | 6 种搜索配置 |
+| 448 | phase-448-final · 实测代码 fb69044f97575f4ab503e99a35c219456ec66d0d | 完整矩阵、复核与效率分析，最终标签另含综合报告和绘图脚本 |
+
+数据与训练均按 [实验配置](configs/phase44/README.md) 和阶段标签恢复。权重及检查点逐文件对应 [models.csv](reports/phase44/models.csv) 和 [weights.sha256](reports/phase44/weights.sha256)。实验期间先记录 HEAD 和运行文件摘要，后提交结果，故部分 run 元数据中的 HEAD 是上一阶段。阶段 442 至 448 的运行文件摘要已逐项对照相应提交的 Git 对象，[复核日志](runs/phase44/448/provenance.log) 已归档。运行 `git rev-parse 'phase-448-final^{commit}'` 可解析含本清单的最终交付提交。
+
+仅在本机保存。建议在另一存储介质上另存完整 Git 库、八份 tar、原始 P3-001 及历史资料，以便主机失效时恢复。项目未设置远程仓库，未向外传输。
+
+最终复核命令为 `python3 -B -m src.phase44.verify_backups`。该命令独立读取八个 tar 归档中的校验表与全部 2,499 个数据文件，并同本机原始数据逐一比对，不覆盖任何运行结果。
