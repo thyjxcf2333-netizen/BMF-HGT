@@ -1,0 +1,16 @@
+{'method': 'cut_m', 'episodes': 2, 'mean_flow': 36.03125, 'policy_loss': -0.0061719004685680074, 'value_mse': 0.009011354258594414, 'clip_fraction': 0.0}
+{'method': 'cut_m', 'episodes': 4, 'mean_flow': 39.96875, 'policy_loss': -0.0036436714387188354, 'value_mse': 0.009418873426814875, 'clip_fraction': 0.018229166666666668}
+{'method': 'cut_m', 'episodes': 6, 'mean_flow': 36.8125, 'policy_loss': -0.005571996172269185, 'value_mse': 0.008735390341219803, 'clip_fraction': 0.028645833333333332}
+{'method': 'cut_m', 'episodes': 8, 'mean_flow': 36.84375, 'policy_loss': -0.0004582256078720093, 'value_mse': 0.004515513030734534, 'clip_fraction': 0.0390625}
+{'method': 'cut_m', 'episodes': 10, 'mean_flow': 39.125, 'policy_loss': -0.007417434671272834, 'value_mse': 0.0029249726503621787, 'clip_fraction': 0.09114583333333333}
+{'method': 'cut_m', 'episodes': 12, 'mean_flow': 36.125, 'policy_loss': -0.020048351647953194, 'value_mse': 0.0037791388555585095, 'clip_fraction': 0.17447916666666666}
+{'method': 'cut_m', 'episodes': 14, 'mean_flow': 37.8125, 'policy_loss': -0.0011310298771907885, 'value_mse': 0.003715030363916109, 'clip_fraction': 0.0}
+{'method': 'cut_m', 'episodes': 16, 'mean_flow': 39.09375, 'policy_loss': -0.00027612146611015004, 'value_mse': 0.002740778203587979, 'clip_fraction': 0.005208333333333333}
+{'method': 'cut_l', 'episodes': 2, 'mean_flow': 36.03125, 'policy_loss': -0.005993298254907131, 'value_mse': 0.010031943500507623, 'clip_fraction': 0.0}
+{'method': 'cut_l', 'episodes': 4, 'mean_flow': 40.46875, 'policy_loss': -0.010313645626107851, 'value_mse': 0.01121697190683335, 'clip_fraction': 0.10416666666666667}
+{'method': 'cut_l', 'episodes': 6, 'mean_flow': 37.1875, 'policy_loss': -0.010221139062196016, 'value_mse': 0.010673196559461454, 'clip_fraction': 0.026041666666666668}
+{'method': 'cut_l', 'episodes': 8, 'mean_flow': 36.46875, 'policy_loss': -0.007673528045415878, 'value_mse': 0.009265224022480348, 'clip_fraction': 0.005208333333333333}
+{'method': 'cut_l', 'episodes': 10, 'mean_flow': 38.59375, 'policy_loss': -0.004132811911404133, 'value_mse': 0.0039536276599392295, 'clip_fraction': 0.03125}
+{'method': 'cut_l', 'episodes': 12, 'mean_flow': 35.96875, 'policy_loss': -0.011995012871921062, 'value_mse': 0.003485705703496933, 'clip_fraction': 0.14583333333333334}
+{'method': 'cut_l', 'episodes': 14, 'mean_flow': 39.0625, 'policy_loss': -0.00865569431334734, 'value_mse': 0.002031696004754243, 'clip_fraction': 0.049479166666666664}
+{'method': 'cut_l', 'episodes': 16, 'mean_flow': 37.71875, 'policy_loss': -0.008101833052933216, 'value_mse': 0.0018711320590227842, 'clip_fraction': 0.15625}

@@ -157,7 +157,7 @@ def evaluate(out, weights, *, variants=VARIANTS, cases=None, archived=None):
     table(out/'cases.csv', rows)
     ref = results[len(BASELINES) + variants.index('full')]
     summary = []
-    for method, flows in zip(BASELINES + VARIANTS, results):
+    for method, flows in zip(BASELINES + variants, results, strict=True):
         delta = [x-y for x, y in zip(ref, flows)]
         summary.append(dict(method=method, mean_flow=mean(flows), full_minus_method=mean(delta),
                             reduction_pct=-100*mean(delta)/mean(flows),
