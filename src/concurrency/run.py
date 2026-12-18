@@ -2,7 +2,6 @@
 import json
 import platform
 import sys
-from dataclasses import asdict
 from multiprocessing import get_context
 from statistics import mean
 from time import perf_counter
@@ -52,6 +51,10 @@ def run(group):
     seeds = [510006] if pilot else CFG['seeds']
     if group.endswith('_extra'):
         cases, seeds = ['high'], CFG['extra']
+    if group.endswith('_replication'):
+        cases, seeds = ['high'], CFG['replication']
+    if (OUT/(group+'_meta.json')).exists():
+        raise FileExistsError('Use a fresh output folder to protect prior episodes.')
     jobs = [(group,c,s,e,m) for c in cases for s in seeds for e in edges for m in CFG['methods']]
     save(OUT/(group+'_meta.json'),dict(sha=git('rev-parse','HEAD'),config=CFG,python=platform.python_version(),
                                      torch=torch.__version__,command=sys.argv,platform=platform.platform()))

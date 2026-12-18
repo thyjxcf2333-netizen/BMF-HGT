@@ -68,8 +68,10 @@ def invariance():
 
 def validate(group):
     invariance()
-    files = sorted(p for g in (group,group+'_extra') for p in (OUT/g).glob('*.json'))
-    assert len(files)==125
+    replicate = group.endswith('_replication')
+    groups = (group,) if replicate else (group,group+'_extra')
+    files = sorted(p for g in groups for p in (OUT/g).glob('*.json'))
+    assert len(files)==(50 if replicate else 125)
     with Pool(12) as pool:
         rows=pool.map(replay,files)
     table(REPORT/(group+'_audit.csv'),rows)
