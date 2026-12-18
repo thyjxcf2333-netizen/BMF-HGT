@@ -39,3 +39,4 @@
 - 188e3212213139c7411541353165c9abd564dd50 为标定检查点与固定组前 125 回合运行版本。原始回合与元数据见 reports/concurrency/fixed.tar.gz。
 - 1c92c58ff1354dfc97e2abfd07e0861b875d0596 保存固定资源首批数据和全历史复核程序。为检验小幅差距的稳定性，追加种子 520011–520020，统一用于两组，不改模型、到达参数或判定口径。
 - dc02baaff29ba6c767be2c9230fc305204bbe29a 是固定组后 10 对的运行版本。原始数据在 reports/concurrency/fixed_replication.tar.gz。
+- 503818c13c33aad3ccc236e49449dc2bbfe77db7 保存固定组全部结果，为扩容组 175 回合的运行版本。原始数据见 reports/concurrency/expanded.tar.gz 和 expanded_replication.tar.gz。运行元数据中包含各自 SHA 与完整配置。五策略预验的元数据记录开发时的父提交，重放用 188e321 的代码。
