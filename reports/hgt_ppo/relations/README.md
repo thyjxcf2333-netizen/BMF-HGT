@@ -56,3 +56,9 @@ out=$(mktemp -d)
 "$PYTHON" -B -m src.hgt_ppo.relations train "$out"
 "$PYTHON" -B -m src.hgt_ppo.relations eval "$out"
 ~~~
+
+## 实验图表
+
+[三页图表合集](../figures/hgt-ppo-results.pdf) · [算法与消融](../figures/comparison.png) · [逐例差值](../figures/paired.png) · [训练诊断](../figures/training.png)
+
+在仓库根目录执行 `python3 -B -m src.hgt_ppo.figures` 可从原始记录重新绘图。前两页使用新增的 16 个测试实例。训练曲线从原型和补充实验中读取同一训练序列的日志，不将训练回合与测试实例合并。
