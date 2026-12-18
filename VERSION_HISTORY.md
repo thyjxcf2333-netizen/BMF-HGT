@@ -35,3 +35,5 @@
 ## HC01 · phase-high-concurrency
 
 基线为 phase-448-final（724da72f8109e77bb3c5dfa668cfd3eb7365e13b）。标定与五策略预实验在该基线上开发，脚本与结果同次入库。未改 P1、4.4 代码和权重。
+
+- 188e3212213139c7411541353165c9abd564dd50 为标定检查点与固定组前 125 回合运行版本。原始回合与元数据见 reports/concurrency/fixed.tar.gz。
