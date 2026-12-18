@@ -1,6 +1,7 @@
 """Shared settings; no mutation of the P1 or HGT-PPO implementation."""
 from pathlib import Path
 import json
+import os
 from random import Random
 from statistics import mean
 import torch
@@ -10,7 +11,7 @@ from src.hgt_ppo.experiment import (CFG, ROOT, Active, generate, build, JointHGT
 from src.env import Simulator, Action
 from src.env.audit import audit
 
-DATA = ROOT/'reports/ppo_diagnosis'
+DATA = Path(os.environ.get('PPO_DIAG_OUT', ROOT/'reports/ppo_diagnosis'))
 HIST = ROOT/'reports/hgt_ppo'
 VALID = list(range(533001,533017))
 ROUNDS = range(9)

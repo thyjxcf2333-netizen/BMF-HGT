@@ -1,0 +1,1 @@
+{"replay": {"validation": 672, "steps": 130048, "switch": 618, "first_cross": 16, "train": 32, "action": 694}, "counterfactual": {"n": 85, "zero": 24, "replicate_correlation": 0.3987199107675336, "average_policy_gain": 0.0006561810100955602, "policy_wins": 36, "policy_losses": 25}}
