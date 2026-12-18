@@ -40,3 +40,4 @@
 - 1c92c58ff1354dfc97e2abfd07e0861b875d0596 保存固定资源首批数据和全历史复核程序。为检验小幅差距的稳定性，追加种子 520011–520020，统一用于两组，不改模型、到达参数或判定口径。
 - dc02baaff29ba6c767be2c9230fc305204bbe29a 是固定组后 10 对的运行版本。原始数据在 reports/concurrency/fixed_replication.tar.gz。
 - 503818c13c33aad3ccc236e49449dc2bbfe77db7 保存固定组全部结果，为扩容组 175 回合的运行版本。原始数据见 reports/concurrency/expanded.tar.gz 和 expanded_replication.tar.gz。运行元数据中包含各自 SHA 与完整配置。五策略预验的元数据记录开发时的父提交，重放用 188e321 的代码。
+- 57036aa2fff934f7eab6ab424260b774fd3f2b8f 保存全部 350 回合、标定数据、回放与统计。最终报告与本条记录同次提交，可用 `git log -1 --format=%H -- reports/concurrency/高并发实验分析报告.md` 定位。见[复现说明](reports/concurrency/README.md)、[数据包校验表](reports/concurrency/SHA256SUMS)和[分析报告](reports/concurrency/高并发实验分析报告.md)。
