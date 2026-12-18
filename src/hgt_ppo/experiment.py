@@ -16,7 +16,7 @@ from src.env.__main__ import ROOT, git
 from src.phase44.common import Active, save, signature, table
 from src.phase44.evaluate import Decide
 from src.rl import gae, update
-from .graph import VARIANTS, build
+from .graph import SUPPORTED, VARIANTS, build
 from .model import JointHGT
 
 CFG = json.loads((ROOT/'configs/hgt_ppo.json').read_text())
@@ -34,8 +34,8 @@ def run_episode(case, method, policy, train=False):
     while not env.done:
         obs = env.observe()
         legal = set(obs.actions())
-        if method in VARIANTS:
-            g = build(obs, method)
+        if method in SUPPORTED or method == 'initial':
+            g = build(obs, 'full' if method == 'initial' else method)
             if {a for a, ok in zip(g.actions, g.mask.tolist()) if ok} != legal:
                 raise AssertionError('mask mismatch')
             with torch.no_grad():
@@ -85,14 +85,14 @@ def optimize(net, optimizer, paths, rng, cfg):
     return dict(zip(('policy_loss', 'value_mse', 'clip_fraction'), map(mean, zip(*stats))))
 
 
-def train(out):
+def train(out, variants=VARIANTS):
     if set(CFG['train_ids']) & set(CFG['test_ids']):
         raise ValueError('overlapping instances')
     out.mkdir(parents=True, exist_ok=False)
-    save(out/'metadata.json', dict(config=CFG, commit=git('rev-parse', 'HEAD'),
+    save(out/'metadata.json', dict(config=CFG, variants=variants, commit=git('rev-parse', 'HEAD'),
                                    torch=str(torch.__version__)))
     curve = []
-    for variant in VARIANTS:
+    for variant in variants:
         rng = Random(CFG['seed'])
         torch.manual_seed(CFG['seed'])
         net = JointHGT(**CFG['model'])
@@ -123,19 +123,26 @@ def restore(path, method):
     return net.eval()
 
 
-def evaluate(out, weights):
+def evaluate(out, weights, *, variants=VARIANTS, cases=None, archived=None):
+    cases = CFG['test_ids'] if cases is None else cases
+    if set(cases) & set(CFG['train_ids']) or len(set(cases)) != len(cases):
+        raise ValueError('overlapping evaluation IDs')
     out.mkdir(parents=True, exist_ok=False)
     hashes, rows, results = {}, [], []
-    for method in BASELINES + VARIANTS:
-        if method in VARIANTS:
-            path = weights/f'{method}.pt'
+    for method in BASELINES + variants:
+        if method in SUPPORTED:
+            source = archived if archived and method in VARIANTS else weights
+            path = source/f'{method}.pt'
             policy = restore(path, method)
             hashes[method] = digest(path)
+        elif method == 'initial':
+            torch.manual_seed(CFG['seed'])
+            policy = JointHGT(**CFG['model']).eval()
         elif method in ('ppo', 'bmf2'):
             policy = Decide(method)
             hashes[method] = policy.hash
         logs = []
-        for case in CFG['test_ids']:
+        for case in cases:
             if method in ('fcfs', 'heft'):
                 policy = Dispatch(method)
             log, _ = run_episode(case, method, policy)
@@ -145,10 +152,10 @@ def evaluate(out, weights):
         save(out/f'{method}.json', logs)
         results.append([x['mean_flow'] for x in logs])
         print(method, mean(results[-1]), flush=True)
-    save(out/'metadata.json', dict(config=CFG, commit=git('rev-parse', 'HEAD'),
+    save(out/'metadata.json', dict(config={**CFG, 'test_ids': cases}, variants=variants, commit=git('rev-parse', 'HEAD'),
                                    torch=str(torch.__version__), weights=hashes))
     table(out/'cases.csv', rows)
-    ref = results[len(BASELINES)]
+    ref = results[len(BASELINES) + variants.index('full')]
     summary = []
     for method, flows in zip(BASELINES + VARIANTS, results):
         delta = [x-y for x, y in zip(ref, flows)]
@@ -159,14 +166,15 @@ def evaluate(out, weights):
     table(out/'summary.csv', summary)
 
 
-def replay(folder, train):
+def replay(folder, train, *, variants=VARIANTS, cases=None):
     """Use unprojected P1, without running the network or trusting saved aggregates."""
     suffix = '_train' if train else ''
-    methods = VARIANTS if train else BASELINES + VARIANTS
+    methods = variants if train else BASELINES + variants
+    cases = CFG['train_ids' if train else 'test_ids'] if cases is None else cases
     counts = {}
     for method in methods:
         logs = json.loads((folder/f'{method}{suffix}.json').read_text())
-        if [x['case'] for x in logs] != CFG['train_ids' if train else 'test_ids']:
+        if [x['case'] for x in logs] != cases:
             raise ValueError('incomplete logs')
         total = multi = joint = 0
         for log in logs:

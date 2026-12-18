@@ -21,12 +21,17 @@ class Rel(IntEnum):
 
 
 VARIANTS = ('full', 'no_m', 'no_l')
+EDGE_CUTS = {
+    'cut_m': (Rel.AT_STATION, Rel.MACHINED, Rel.TO_MACHINE, Rel.FROM_MACHINE),
+    'cut_l': (Rel.AGV_POOL, Rel.DISPATCHED, Rel.TO_TRANSPORT, Rel.FROM_TRANSPORT),
+}
+SUPPORTED = VARIANTS + tuple(EDGE_CUTS)
 
 
 def build(obs: Observation, variant='full'):
     """Rebuild at each decision. Never consult a Scenario or a private event queue."""
     plant, now = obs.plant, obs.time
-    if variant not in VARIANTS or plant.mode != 'formal':
+    if variant not in SUPPORTED or plant.mode != 'formal':
         raise ValueError('expected a P1 formal observation and known variant')
     trace = {(r.order, r.task): r for r in obs.tasks}
     cpus = plant.local + plant.edge
@@ -40,7 +45,13 @@ def build(obs: Observation, variant='full'):
         x.append([*features] + [0.] * (NODE_DIM - len(features)))
         return len(x) - 1
 
+    # Removing both directions here leaves every node, its observations and
+    # the critic's pooling denominator unchanged in the relation-only trial.
+    removed = EDGE_CUTS.get(variant, ())
+
     def connect(i, j, relation, *features):
+        if relation in removed:
+            return
         links.extend(((i, j), (j, i)))
         relations.extend((int(relation), relation + DIRECTIONS))
         attrs.extend([[*features] + [0.] * (EDGE_DIM - len(features))] * 2)
