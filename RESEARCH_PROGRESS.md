@@ -69,3 +69,4 @@
 - 445 · phase-445-ppo。基于 48736de 的 BMF 末轮，单种子 44401，3,584 次交互。[PPO 融合验证](reports/phase44/PPO融合验证.md)。权重 runs/phase44/445/ppo/last.pt，含预训练摘要。
 - 446 · phase-446-ddqn。6a12d31，单种子 44401，3,584 次交互、64 次更新。权重 runs/phase44/446/ddqn/last.pt。[Double DQN 对照](reports/phase44/DoubleDQN验证.md)。
 - 447 · phase-447-mcts。基于 abb0eff，8 次遍历、6 种配置、120 个回合。深度 5 完整模拟出现初步收益，单独叶值替代效果不佳。[MCTS 验证](reports/phase44/MCTS有限预算验证.md)。
+- 448 在线效率与矩阵复核 · 2026-12-18。基于 16ad507，保留未改动的 P1 事件核心。新运行 1,440 个主矩阵与追加回合、40 个搜索机制对照回合、48 个压力回合。合并 442 后共 1,904 个完整回合。独立回放 4,208,000 次决策和 7,712,000 条任务，逐单完成时间与吞吐率一致。[在线效率报告](reports/phase44/在线决策效率分析报告.md) · [逐步回放日志](runs/phase44/448/replay.log)。

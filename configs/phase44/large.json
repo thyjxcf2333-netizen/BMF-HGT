@@ -1,0 +1,8 @@
+{
+ "matrix":["gnn","rel","hgt","bmf","bmf2","ppo","ddqn","roll5"],
+ "stress":["gnn","hgt","bmf","ppo","ddqn","roll5"],
+ "mechanism":["roll3","prior3"],
+ "workers":18,
+ "timing_scales":[600,1000,2000],
+ "timing_methods":["short","top2","bmf","bmf2","roll5","prior3"]
+}
