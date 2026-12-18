@@ -85,3 +85,4 @@
 - 分支 phase-hgt-ppo，基线 506c97bad2173bf24f2717ff3866dc74225fdff3，协议 f53c34e74ef8bd7cd1b1e5548faf521e624039c1，训练前 9e4bfd716d736ff3adf5de91574f739611fbd30e，结果归档 a6526bf91f16ba19fae8563c5fbac502e8dccb93。
 - [实验协议](reports/hgt_ppo/protocol.md) 记录 P1 的运输信息边界。五类节点动态构图和 PPO 联合掩码已验证。单一训练种子 44401，完整、去制造和去物流分别训练 16 个 16 单场景。原始 P1 回放训练及评估 6,656 次动作全部通过。
 - [结果与消融分析](reports/hgt_ppo/README.md) · [配置](configs/hgt_ppo.json) · [完整权重](reports/hgt_ppo/pilot/train/full.pt) · [逐例结果](reports/hgt_ppo/pilot/eval/cases.csv)。8 个留出实例上，完整模型平均流动时间 36.0703 tick，未超过原 PPO 35.8281、HEFT 35.1094、FCFS 35.4609 或 BMF-HGT Top-2 35.1406。相对去制造和去物流分别缩短 1.49% 和 0.80%，物流方向受单个样本影响。暂不替换已有方法。
+- [关系消融与独立复核](reports/hgt_ppo/relations/README.md) · 2026-12-18。基于 a78ece0，3aca3fd 固定只删关系的对照，ad59a98 保存两个新权重及完整汇总检查。完整模型同种子复训完全一致。新 16 个留出实例平均流动时间 36.5703 刻，原 PPO 35.9570，未更新初始化 35.9297。保留制造边较只删制造边缩短 1.72%，物流边未显示稳定收益。新增 12,288 步经 P1 回放，无非法动作。下一步优先检查 PPO 更新与长期收益偏差。
