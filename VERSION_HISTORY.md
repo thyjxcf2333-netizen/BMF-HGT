@@ -45,3 +45,7 @@
 ## phase-hgt-ppo · 2026-12-18
 
 由 506c97b 建立。f53c34e 为观察范围及实验协议，9e4bfd7 为训练前实现，a6526bf 保存原型权重和轨迹，a78ece0 为初始分析。补充实验在 3aca3fdecb1e3bea8d8890be08955252c4bad8f0 训练两份仅删关系的权重，ad59a9899872acb53d6a711aff1ad5765e393b82 为权重和最终评估代码。单种子 44401。[结果、复核和恢复命令](reports/hgt_ppo/relations/README.md)与本条同次提交。百单分支 codex/phase-hgt-ppo-100 独立保留。
+
+## HGT-PPO 更新机制诊断 · phase-hgt-ppo
+
+基线 39c8ec6，训练 d03e4f3，验证 fc22105，首动作分歧和正向归因 daf3f28，反向复核 713a06e，汇总审计 08fd47b284fad88ed5da2a385e81fe61ed4ce7f3。见[完整复现记录](reports/ppo_diagnosis/reproduce.md)与[诊断报告](reports/ppo_diagnosis/策略更新机制诊断报告.md)。检查点位于 reports/ppo_diagnosis/train，未覆盖历史权重。报告与本条同次提交。
