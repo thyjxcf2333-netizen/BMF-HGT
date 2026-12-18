@@ -1,0 +1,13 @@
+{
+  "version":"hc01", "template":"C4", "workers":16,
+  "methods":["bmf2","top2","ppo","fcfs","heft"],
+  "seeds":[520001,520002,520003,520004,520005],
+  "extra":[520006,520007,520008,520009,520010],
+  "columns":["orders","initial","interval","pause"],
+  "cases":{
+    "standard":[100,0,5,0],
+    "high":[100,50,3,50],
+    "stress":[300,50,2.85,50],
+    "long":[500,50,2.85,50]
+  }
+}
