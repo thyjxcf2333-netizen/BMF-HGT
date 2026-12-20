@@ -49,3 +49,7 @@
 ## HGT-PPO 更新机制诊断 · phase-hgt-ppo
 
 基线 39c8ec6，训练 d03e4f3，验证 fc22105，首动作分歧和正向归因 daf3f28，反向复核 713a06e，汇总审计 08fd47b284fad88ed5da2a385e81fe61ed4ce7f3。见[完整复现记录](reports/ppo_diagnosis/reproduce.md)与[诊断报告](reports/ppo_diagnosis/策略更新机制诊断报告.md)。检查点位于 reports/ppo_diagnosis/train，未覆盖历史权重。报告与本条同次提交。
+
+## codex/phase-action-value · 2026-12-20
+
+基线 769db93，协议和生成 f95114f，训练 6110c8a，估值检验 fc8b0a0，闭环 8a47dc1，审计与拆分 37e26fa。代码、分支记录、三份新权重、原始轨迹和单独的闭环样本均已归档。完整 SHA 和命令见[复现记录](reports/action_value/reproduce.md)。[分析报告](reports/action_value/README.md)和版本记录同次提交。

@@ -1,0 +1,57 @@
+test_components (test_action_value.ActionValueTest.test_components) ... ok
+test_no_peek (test_action_value.ActionValueTest.test_no_peek) ... ok
+test_reproduce_one_case_per_method (test_action_value.ActionValueTest.test_reproduce_one_case_per_method) ... ok
+test_weights_and_data_split (test_action_value.ActionValueTest.test_weights_and_data_split) ... ok
+test_capacity_compatibility_dependency (test_hgt_ppo.JointTest.test_capacity_compatibility_dependency) ... ok
+test_joint_batch_and_gradient (test_hgt_ppo.JointTest.test_joint_batch_and_gradient) ... ok
+test_no_future_information (test_hgt_ppo.JointTest.test_no_future_information) ... ok
+test_variants_and_real_dispatch (test_hgt_ppo.JointTest.test_variants_and_real_dispatch) ... ok
+test_legal_distribution_with_isolated_resources (test_hgt_relations.RelationCuts.test_legal_distribution_with_isolated_resources) ... ok
+test_nodes_features_and_mask_preserved (test_hgt_relations.RelationCuts.test_nodes_features_and_mask_preserved) ... ok
+test_hidden_future (test_p2.GraphTests.test_hidden_future) ... ok
+test_safety_and_mask (test_p2.GraphTests.test_safety_and_mask) ... ok
+test_terminal_and_nonstandard_dag (test_p2.GraphTests.test_terminal_and_nonstandard_dag) ... ok
+test_typed_edges_and_occupancy (test_p2.GraphTests.test_typed_edges_and_occupancy) ... ok
+test_upload_queue_and_local_gain (test_p2.GraphTests.test_upload_queue_and_local_gain) ... ok
+test_ablations_and_configuration (test_p2.ModelTests.test_ablations_and_configuration) ... ok
+test_batch_and_candidate_independence (test_p2.ModelTests.test_batch_and_candidate_independence) ... ok
+test_cpu_cuda_agreement (test_p2.ModelTests.test_cpu_cuda_agreement) ... skipped 'CUDA device unavailable'
+test_injection_and_locality (test_p2.ModelTests.test_injection_and_locality) ... ok
+test_renumbering_nodes_and_edges (test_p2.ModelTests.test_renumbering_nodes_and_edges) ... ok
+test_segment_softmax (test_p2.ModelTests.test_segment_softmax) ... ok
+test_shared_encoding_and_gradient (test_p2.ModelTests.test_shared_encoding_and_gradient) ... ok
+test_value_target_direction (test_p2.ModelTests.test_value_target_direction) ... ok
+test_batch_outputs_and_gradients (test_p3.TestBatch.test_batch_outputs_and_gradients) ... ok
+test_cuda_batch_outputs_and_gradients (test_p3.TestBatch.test_cuda_batch_outputs_and_gradients) ... skipped 'requires CUDA'
+test_masked_loss (test_p3.TestBatch.test_masked_loss) ... ok
+test_overlapping_splits_rejected (test_p3.TestBatch.test_overlapping_splits_rejected) ... ok
+test_double_q (test_p3.TestRL.test_double_q) ... ok
+test_ppo_and_dyna (test_p3.TestRL.test_ppo_and_dyna) ... ok
+test_resume_matches_uninterrupted_training (test_p3.TestRL.test_resume_matches_uninterrupted_training)
+Interrupt after round one and check RNG, trajectory, replay and weights. ... ok
+test_undiscounted_gae (test_p3.TestRL.test_undiscounted_gae) ... ok
+test_foreign_cases_and_gae (test_ppo_diagnosis.TestUpdateAudit.test_foreign_cases_and_gae) ... ok
+test_frozen_and_joint (test_ppo_diagnosis.TestUpdateAudit.test_frozen_and_joint) ... ok
+test_switches_and_masks (test_ppo_diagnosis.TestUpdateAudit.test_switches_and_masks) ... ok
+test_all_visible_prediction_equals_deterministic_execution (test_runner.Runner.test_all_visible_prediction_equals_deterministic_execution) ... ok
+test_jitter_and_load_have_independent_streams (test_runner.Runner.test_jitter_and_load_have_independent_streams) ... ok
+test_mask_and_policy_inputs (test_runner.Runner.test_mask_and_policy_inputs) ... ok
+test_two_policies_identical_inputs_and_no_overwrite (test_runner.Runner.test_two_policies_identical_inputs_and_no_overwrite) ... ok
+test_agv_and_machine_competition (test_sim.Events.test_agv_and_machine_competition) ... ok
+test_bandwidth_and_heterogeneity (test_sim.Events.test_bandwidth_and_heterogeneity) ... ok
+test_chain_and_local_safety (test_sim.Events.test_chain_and_local_safety) ... ok
+test_empty_gap_and_downstream_release (test_sim.Events.test_empty_gap_and_downstream_release) ... ok
+test_invalid_input (test_sim.Events.test_invalid_input) ... ok
+test_no_cpu_reservation_and_busy_mask (test_sim.Events.test_no_cpu_reservation_and_busy_mask) ... ok
+test_physical_only (test_sim.Events.test_physical_only) ... ok
+test_transfer_overlap_fifo_and_reward (test_sim.Events.test_transfer_overlap_fifo_and_reward) ... ok
+test_branch_midflight_and_overdue (test_sim.Information.test_branch_midflight_and_overdue) ... ok
+test_branch_reconstruction (test_sim.Information.test_branch_reconstruction) ... ok
+test_hidden_arrivals_and_unknown_durations (test_sim.Information.test_hidden_arrivals_and_unknown_durations) ... ok
+test_reproducible_and_scalable (test_sim.Information.test_reproducible_and_scalable) ... ok
+test_reference_actions_and_task_times (test_sim.Legacy.test_reference_actions_and_task_times) ... ok
+
+----------------------------------------------------------------------
+Ran 51 tests in 7.439s
+
+OK (skipped=2)
