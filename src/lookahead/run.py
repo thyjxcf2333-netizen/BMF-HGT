@@ -39,6 +39,9 @@ def verify(sc,steps,flows):
 
 
 def controller(name,net):
+    if name=="immediate":
+        from .policy import Immediate
+        return Immediate(net)
     if name in ('fcfs','heft'):
         return Dispatch(name)
     if name=='bmf2':

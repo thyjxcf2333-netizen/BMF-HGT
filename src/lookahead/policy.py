@@ -92,3 +92,18 @@ class Planner:
             self.cache=paths[idx]
         info['search_s']=perf_counter()-start
         return opts[idx],info
+
+
+class Immediate:
+    """No rollout. Minimize nominal response for exactly the same selected task."""
+    def __init__(self,net):
+        self.net=net
+
+    def __call__(self,x):
+        a=choose(self.net,x)
+        opts=alternatives(x,a)
+        if not opts:
+            return a,dict(original=a,options=[])
+        task=next(o for o in x.orders if o.id==a.order).tasks[a.task]
+        b=min(opts,key=lambda b:(sum(x.plant.timing(task,b.node)),b!=a,b.node))
+        return b,dict(original=a,options=opts)
