@@ -53,3 +53,7 @@
 ## codex/phase-action-value · 2026-12-20
 
 基线 769db93，协议和生成 f95114f，训练 6110c8a，估值检验 fc8b0a0，闭环 8a47dc1，审计与拆分 37e26fa。代码、分支记录、三份新权重、原始轨迹和单独的闭环样本均已归档。完整 SHA 和命令见[复现记录](reports/action_value/reproduce.md)。[分析报告](reports/action_value/README.md)和版本记录同次提交。
+
+## phase-lookahead-optimization · 2026-12-20
+
+起点 6b76602。55306a6 固定预算与预实验，2510dbb 归档预实验与训练实现，f40a95e 保存分类头并执行主实验，8bd4688 保存 900 个主回合并启动到达诊断，6ec448a 保存反事实并启动复测，e22d539 保存单进程结果、分析代码和 BMF-HGT 权重副本，a06bb0f 保存配对结果、图和测试。历史权重与报告保持原样。[完整 SHA 和重跑命令](reports/lookahead/reproduce.md)及[分析报告](reports/lookahead/在线决策效率分析报告.md)与本记录同次提交。
