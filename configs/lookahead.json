@@ -1,0 +1,24 @@
+{
+  "seed":44401, "workers":8, "bootstrap":5000,
+  "scenes":{
+    "burst":{"n":16,"edges":2,"initial":8,"interval":2,"pause":12},
+    "stream":{"n":16,"edges":2,"initial":0,"interval":2.5,"pause":0},
+    "long":{"n":32,"edges":2,"initial":8,"interval":2,"pause":12}
+  },
+  "pilot":{"burst":[561001,561006],"stream":[561001,561006]},
+  "main":{"burst":[562001,562024],"stream":[562001,562024],"long":[563001,563012]},
+  "baselines":["original","fcfs","heft","bmf2"],
+  "plans":{
+    "full":[3,"hgt",0,"all"],
+    "pair":[2,"hgt",0,"all"],
+    "cache":[3,"hgt",0,"cache"],
+    "select":[2,"hgt",0,"edge_cache"],
+    "fast3":[3,"short",0,"all"],
+    "fast2":[2,"short",0,"all"],
+    "half":[2,"short",0,"alternate"],
+    "mc1":[2,"short",1,"all"],
+    "mc2":[2,"short",2,"all"],
+    "mc4":[2,"short",4,"all"]
+  },
+  "student":{"epochs":12,"lr":0.003,"batch":32,"hidden":16}
+}
