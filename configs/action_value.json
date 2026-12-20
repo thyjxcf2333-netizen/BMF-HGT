@@ -1,0 +1,8 @@
+{
+  "seed":44401, "scene":{"n":16,"edges":2,"initial":8,"interval":2,"pause":12},
+  "train":[551001,551032],"holdout":[552001,552016],"closed":[553001,553016],
+  "workers":10,"model":{"width":32,"epochs":24,"lr":0.003,"weight_decay":0.001,"batch":64},
+  "variants":["local","competition","graph"],
+  "targets":["wait","flow","others_flow","own_flow","ml_wait","upload_queue"],
+  "bootstrap":5000
+}
