@@ -1,0 +1,1 @@
+{"commit": "8a47dc17749463df8470efc5b06c8fece940bb93", "actor": "e9eb5e5c76ed0024ceab1be547467405eadb10c1ad2c4913e42f016343b01c46", "cases": [553001, 553002, 553003, 553004, 553005, 553006, 553007, 553008, 553009, 553010, 553011, 553012, 553013, 553014, 553015, 553016], "methods": ["original", "nominal", "local", "competition", "graph", "own", "additive", "visible"]}
