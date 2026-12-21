@@ -1,0 +1,40 @@
+{
+  "accepted": false,
+  "commit": "858cb60a550cab6661ca2927997a3e84111bf5b6",
+  "criteria": {
+    "greedy_12": true,
+    "greedy_16": true,
+    "node_rotation": true,
+    "not_fixed": false,
+    "sample_12": false,
+    "sample_16": false,
+    "task_rotation": true
+  },
+  "measured": {
+    "greedy_0": 37.64453125,
+    "greedy_12": 36.9140625,
+    "greedy_16": 36.83984375,
+    "greedy_4": 36.6328125,
+    "greedy_8": 36.9609375,
+    "match": 1.0,
+    "mean_tv": 0.00043947845697402956,
+    "mode": "C",
+    "node_hits": 502,
+    "node_n": 502,
+    "node_rate": 1.0,
+    "parameters": 229715,
+    "priority": "p021",
+    "sample_0": 37.0390625,
+    "sample_12": 37.078125,
+    "sample_16": 37.0859375,
+    "sample_4": 37.0390625,
+    "sample_8": 37.0546875,
+    "seed": 44401,
+    "shared_pairs": 230,
+    "split": "validation",
+    "switch": 0,
+    "task_hits": 473,
+    "task_n": 473,
+    "task_rate": 1.0
+  }
+}
