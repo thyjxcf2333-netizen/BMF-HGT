@@ -1,0 +1,14 @@
+{
+ "base": "16cd076f334b9c995b27f5953f95eecace94cc5a",
+ "source_commit": "ca2685da1e053bedc47d7425e69a3767f0abc9e5",
+ "zip_sha256": "ae6e9ccc6ec0f55cf2b5853f1462e62e99c5c513721821557eec7b42ac575d7a",
+ "sizes":[10,15,20,25,30,35,40], "split_seed":61102, "local_seed":61103,
+ "train_order_seed":61104, "validation_sampling_seed":61105,
+ "test_per_size":100, "validation_per_size":100,
+ "seeds":[44401,44402,44403], "batch_graphs":16, "pilot_updates":16,
+ "pilot_checkpoints":[0,4,8,12,16], "pilot_val_graphs":64, "validation_draws":2,
+ "expanded_checkpoints":[30,44,58], "expanded_val_per_size":24,
+ "pilot_gate":"seed 44401, 10 tasks, sampled validation cost at both updates 12 and 16 lower than initialization; finite PPO logs and legal rollouts",
+ "primary":"greedy final checkpoint vs HEFT, pair by graph, no validation selection",
+ "bootstrap_draws":5000, "bootstrap_seed":61106
+}

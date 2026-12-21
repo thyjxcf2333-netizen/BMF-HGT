@@ -89,3 +89,7 @@
 - 3a291529315029538039ef97cb1787968f74f5ed 保存公开图字段关系、图 4/5 校准读数及两类必要条件。
 - 69452a3b7033b23b757a57516287248f45212a79 归档 12 种模型解释、8,400 条逐图记录、两张图的逐任务回放及手算测试。
 - `jso-mapping-timing-v1` 定位[最终报告](jso_mapping/README.md)、复跑脚本与 SHA256SUMS。执行 `git rev-parse 'jso-mapping-timing-v1^{commit}'` 可查看报告提交。完整历史备份位置为 runs/jso_backups/jso-mapping-timing-v1.bundle，附 .sha256。输入沿用前次审查的外部压缩包和论文，不打入 Git。
+
+## phase-jso-approx-reproduction · 2026-12-21
+
+基于 16cd076f334b9c995b27f5953f95eecace94cc5a，保留 jso、jso_audit、jso_mapping 和 P1。新增 jso_approx 目录。
