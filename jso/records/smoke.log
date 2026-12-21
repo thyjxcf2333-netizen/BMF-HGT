@@ -1,0 +1,1 @@
+Passed smoke: 40 actions, deterministic evaluation {'seed': 410004, 'latency_ms': 2026.0121511666664, 'energy_j': 15.378180101999998, 'cost': 0.27269852031506003, 'reward': -0.2638674105722162, 'gap': 0.008831109742843846, 'illegal': 0}

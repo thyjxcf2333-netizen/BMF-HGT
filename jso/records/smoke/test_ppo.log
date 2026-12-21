@@ -1,0 +1,10 @@
+test_advantage (jso.tests.test_ppo.Network.test_advantage) ... ok
+test_gradient_and_sync (jso.tests.test_ppo.Network.test_gradient_and_sync) ... ok
+test_masks_joint_and_ratio (jso.tests.test_ppo.Network.test_masks_joint_and_ratio) ... ok
+test_multi (jso.tests.test_ppo.Network.test_multi) ... ok
+test_padding (jso.tests.test_ppo.Network.test_padding) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.552s
+
+OK

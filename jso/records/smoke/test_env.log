@@ -1,0 +1,12 @@
+test_core_contention (jso.tests.test_env.Mechanics.test_core_contention) ... ok
+test_exact (jso.tests.test_env.Mechanics.test_exact) ... ok
+test_fork_and_merge (jso.tests.test_env.Mechanics.test_fork_and_merge) ... ok
+test_invalid_dag (jso.tests.test_env.Mechanics.test_invalid_dag) ... ok
+test_one (jso.tests.test_env.Mechanics.test_one) ... ok
+test_path (jso.tests.test_env.Mechanics.test_path) ... ok
+test_replay (jso.tests.test_env.Mechanics.test_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.044s
+
+OK
