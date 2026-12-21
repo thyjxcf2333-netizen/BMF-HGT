@@ -1,0 +1,49 @@
+3.10.12 9.0.1 1.21.5 3.5.1
+pdftoppm version 22.02.0
+Copyright 2005-2022 The Poppler Developers - http://poppler.freedesktop.org
+Copyright 1996-2011 Glyph & Cog, LLC
+4 local [2.56009, 3.72952, 4.93483, 6.35537, 7.62525, 8.71816, 10.29894] max diff 0.00445778574784228
+4 remote [0.97453, 1.42891, 1.85699, 2.39747, 2.86141, 3.33014, 3.94954] max diff 0.004695283575735232
+5 local [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0] max diff 0.00026184122348893446
+5 remote [0.63811, 0.63128, 0.61735, 0.6138, 0.61981, 0.63374, 0.62609] max diff 0.00016660730745710062
+10 539.82 581.5684 0.6693 0.742 0.9745 4.7 123.4335 0.6382 0.6381
+15 772.1 806.3557 0.9721 1.0599 1.4289 5.1666 144.5813 0.6313 0.6313
+20 998.09 1056.4283 1.2738 1.3599 1.857 5.7683 150.0656 0.6176 0.6173
+25 1272.73 1315.831 1.6311 1.7259 2.3975 6.3786 173.7936 0.6138 0.6138
+30 1552.49 1600.4659 1.9518 2.0978 2.8614 6.2769 170.925 0.6199 0.6198
+35 1818.04 1870.9421 2.2326 2.4535 3.3301 6.2688 177.1108 0.6338 0.6337
+40 2107.74 2163.8576 2.5941 2.8048 3.9495 8.4707 228.3388 0.6263 0.6261
+ready 0 117.08724 0.78202 0.78202 0.11943
+prefetch 0 59.3531 0.78202 0.78202 0.18149
+ready_serial_dl 0 118.26982 0.78202 0.78202 0.11893
+prefetch_serial_dl 0 58.06841 0.78202 0.78202 0.18094
+input_expect 0 599.92511 1.70495 1.70495 0.36791
+return_size 0 150.4515 0.59052 0.59052 0.10279
+prefetch_return_size 0 36.52492 0.59052 0.59052 0.16487
+entry_local 0 93.80587 7.30598 0.83124 0.01829
+exit_local 0 14.05621 6.28714 0.55292 0.04133
+pilot_local 0 37.4884 2.64688 0.10144 0.09148
+prefetch_pilot 0 173.51912 2.64688 0.10144 0.16528
+pilot_shared_ul 0 108.11365 2.64688 0.10144 0.06843
+Power controls 4.242079127961958 4.250316867280578
+max_from_time 1.0629391998636208 1.1197370700338576
+needed_for_energy 1.4559686353995636 1.5224818258847468
+needed_minus_002J 1.4260882353885194 1.514772158778278
+cost_delta -4.794467242441591e-06 0.0002426633520521415
+test_all_aggregates (jso_mapping.test_checks.Calendar) ... ok
+test_bound_chain (jso_mapping.test_checks.Calendar) ... ok
+test_ready_and_prefetch (jso_mapping.test_checks.Calendar) ... ok
+test_simultaneous_downlinks (jso_mapping.test_checks.Calendar) ... ok
+test_two_directions (jso_mapping.test_checks.Calendar) ... ok
+test_all_counterfactuals_present (jso_audit.test_audit.TimingChecks) ... ok
+test_chain_upload_overlaps_only_when_allowed (jso_audit.test_audit.TimingChecks) ... ok
+test_max_over_all_exits (jso_audit.test_audit.TimingChecks) ... ok
+test_optimistic_path_ignores_placement (jso_audit.test_audit.TimingChecks) ... ok
+test_published_local (jso_audit.test_audit.TimingChecks) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.036s
+
+OK
+Identical data and chart
+Pilot, parameter audit and P1 unchanged
