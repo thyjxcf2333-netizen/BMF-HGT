@@ -81,3 +81,7 @@
 - 83b939ff30a93e52f4f04a12ec0bf3f98cbb2ff3 以原 JSO 引擎校验数值映射，保存历史轨迹、冻结验证方案回放及原图读数。
 - 9ecdec812899c41c30c8b049aa0515784b52f801 保存输入区间、策略无关时延下限、固定顺序对照图与校验脚本。原模型沿用 d74901c 的 jso/SHA256SUMS。
 - 审查报告与最终校验清单由标签 `jso-parameter-audit-v1` 定位。执行 `git rev-parse 'jso-parameter-audit-v1^{commit}'` 可取得报告提交。完整本地 Git 备份位于 runs/jso_backups/jso-parameter-audit-v1.bundle，旁置 .sha256。外部输入和复跑方法见 [审查报告](jso_audit/README.md)。
+
+## codex/jso-mapping-timing · 2026-12-21
+
+起点 d31635fb2ce8fa4ca7c09e476b408e844e04aa38，沿用 jso-parameter-audit-v1 的论文和外部图哈希。新结果置于 jso_mapping/。
