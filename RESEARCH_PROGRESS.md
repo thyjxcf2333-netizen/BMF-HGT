@@ -106,3 +106,4 @@
 ## JSO-PPO 独立复现 · 2026-12-21
 
 - 交接包预检通过。已冻结[诊断配置](jso/configs/lock.json)，登记[假设](jso/reference/assumptions.csv)和[资料核查](jso/reference/sources.md)。表 2 单核下限与表 4 不相容，仅进行有限试验。未改动 P1。
+- 环境门槛已通过。[7 项环境测试](jso/records/environment.log)覆盖手算、链、汇合、四核、随机重放和微型最优。已锁定 158 个不重叠的训练、验证、测试实例。终局下载使单任务远端样例的累计奖励加成本为 0.04。
