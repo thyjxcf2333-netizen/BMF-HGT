@@ -1,0 +1,1 @@
+{'episodes': 140, 'actions': 1750, 'illegal': 0, 'frozen_policy_replays': 20, 'same_placement': 20, 'same_order': 2, 'mean_gap': {10: 0.006939879137277458, 15: 0.00494809284325107}}

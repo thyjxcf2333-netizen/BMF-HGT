@@ -1,0 +1,18 @@
+test_bound (jso.tests.test_certificate.Certificates.test_bound) ... ok
+test_core_contention (jso.tests.test_env.Mechanics.test_core_contention) ... ok
+test_exact (jso.tests.test_env.Mechanics.test_exact) ... ok
+test_fork_and_merge (jso.tests.test_env.Mechanics.test_fork_and_merge) ... ok
+test_invalid_dag (jso.tests.test_env.Mechanics.test_invalid_dag) ... ok
+test_one (jso.tests.test_env.Mechanics.test_one) ... ok
+test_path (jso.tests.test_env.Mechanics.test_path) ... ok
+test_replay (jso.tests.test_env.Mechanics.test_replay) ... ok
+test_advantage (jso.tests.test_ppo.Network.test_advantage) ... ok
+test_gradient_and_sync (jso.tests.test_ppo.Network.test_gradient_and_sync) ... ok
+test_masks_joint_and_ratio (jso.tests.test_ppo.Network.test_masks_joint_and_ratio) ... ok
+test_multi (jso.tests.test_ppo.Network.test_multi) ... ok
+test_padding (jso.tests.test_ppo.Network.test_padding) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.652s
+
+OK
