@@ -107,3 +107,4 @@
 - 78cd5ef408a0abeba3eac66c097b0b6d4a4284e1 为 44401 的 V0 和等预算普通 PPO 训练版本。各自初始及第 4/8/12/16 轮策略文件由 records/seed44401 下对应 frozen.json 绑定。
 - a0fa6b8674d8ab951419069a084aac0b473ff37e 冻结首种子与不扩训决定。固定位置顺序对照仅取自验证集，Hfixed 和 Vfixed 是单种子诊断。
 - 3aa76b23ce946ed34945aa3bccc876e75b7405bc 为独立测试版本，288 个逐步记录各自含场景签名、动作、奖励、单步时间与逐单流动时间。
+- ad789abcce0b4af7fa5b70b26f1c763410d502e9 归档九组回放、配对结果与任务行旋转诊断。最终报告及复跑入口通过标签 `jso-ppo-p1-v0` 定位，查看提交可执行 `git rev-parse 'jso-ppo-p1-v0^{commit}'`。本地完整备份 runs/jso_backups/jso-ppo-p1-v0.bundle，附 .sha256。
