@@ -97,3 +97,5 @@
 - ee67cd391b14de7bc25810f54cafc499e204113e 数据清单、约束、旧测试复查与三项规则基准。清单标记的源版本为预先登记提交，实际生成脚本见此提交。
 - bbadc63e761a031a928239eff26b853fe4108ff4 为 44401/44402/44403 的训练代码版本。各 seed 目录下 frozen.json 记录初始、16 轮及 58 轮权重的 SHA-256 和版本。
 - 65a7105fa7d6b0bf1e7e8a2a0776bd380725c3cb 保存 9 份权重、训练日志与冻结评估程序。独立测试在本提交执行，原始记录见 jso_approx/records/test/。
+- 11a2722392387127c35bfd355e2030ca65dbbb9f 保存 12,600 条独立测试回放、按图配对、分头贡献与区间。
+- 最终报告与独立复跑比对由标签 `jso-approx-reproduction-v1` 定位，使用 `git rev-parse 'jso-approx-reproduction-v1^{commit}'` 查看提交。[复跑与数据字典](jso_approx/reproduction.md)列出上游数据和模型恢复方法。完整历史本地备份 runs/jso_backups/jso-approx-reproduction-v1.bundle，校验值见同名 .sha256。
