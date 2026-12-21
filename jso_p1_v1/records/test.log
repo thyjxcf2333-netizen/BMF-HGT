@@ -1,0 +1,11 @@
+32 audited episodes
+64 audited episodes
+96 audited episodes
+128 audited episodes
+160 audited episodes
+192 audited episodes
+224 audited episodes
+{'mode': 'V0', 'seed': 44401, 'split': 'test', 'task_n': 936, 'node_n': 978, 'task_hits': 0, 'node_hits': 978, 'task_rate': 0.0, 'node_rate': 1.0, 'priority': 'p012', 'match': 1.0, 'shared_pairs': 475, 'switch': 0, 'mean_tv': 0.0}
+{'mode': 'A', 'seed': 44401, 'split': 'test', 'task_n': 934, 'node_n': 995, 'task_hits': 934, 'node_hits': 995, 'task_rate': 1.0, 'node_rate': 1.0, 'priority': 'p012', 'match': 1.0, 'shared_pairs': 468, 'switch': 0, 'mean_tv': 0.0}
+{'mode': 'B', 'seed': 44401, 'split': 'test', 'task_n': 932, 'node_n': 984, 'task_hits': 0, 'node_hits': 984, 'task_rate': 0.0, 'node_rate': 1.0, 'priority': 'p021', 'match': 1.0, 'shared_pairs': 481, 'switch': 0, 'mean_tv': 0.0003982667429779275}
+{'mode': 'C', 'seed': 44401, 'split': 'test', 'task_n': 935, 'node_n': 998, 'task_hits': 935, 'node_hits': 998, 'task_rate': 1.0, 'node_rate': 1.0, 'priority': 'p021', 'match': 1.0, 'shared_pairs': 479, 'switch': 0, 'mean_tv': 0.00042435750831890703}
