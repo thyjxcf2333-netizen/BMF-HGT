@@ -79,3 +79,5 @@
 - 9d3a9e34c6c0a574730239c613fd6d312411af6f 登记审查方法。外部仓库固定到 ca2685da1e053bedc47d7425e69a3767f0abc9e5，未执行其代码或纳入其原始文件。
 - 72da964c6627c24764cf141d83fce7ad973fa6c2 保存文献 [22] 数据复算、图级汇总和通信假设原始结果。
 - 83b939ff30a93e52f4f04a12ec0bf3f98cbb2ff3 以原 JSO 引擎校验数值映射，保存历史轨迹、冻结验证方案回放及原图读数。
+- 9ecdec812899c41c30c8b049aa0515784b52f801 保存输入区间、策略无关时延下限、固定顺序对照图与校验脚本。原模型沿用 d74901c 的 jso/SHA256SUMS。
+- 审查报告与最终校验清单由标签 `jso-parameter-audit-v1` 定位。执行 `git rev-parse 'jso-parameter-audit-v1^{commit}'` 可取得报告提交。完整本地 Git 备份位于 runs/jso_backups/jso-parameter-audit-v1.bundle，旁置 .sha256。外部输入和复跑方法见 [审查报告](jso_audit/README.md)。
