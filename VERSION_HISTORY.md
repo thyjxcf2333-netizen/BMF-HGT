@@ -69,3 +69,4 @@
 - 48f417ad85dbf248e938aa475d3e7662d47bb847 为独立 MEC 环境、基线、环境测试及数据冻结检查点。
 - 5bc9e0be211e75a2e4bf6731d1cedc3a728d55ee 执行训练前测试和冒烟验收。
 - 04e434d8b58f25f24b8ada8e2e02d144859c6108 为冒烟结果及双规模试训练执行版本。权重摘要与代码对应关系见 jso/records/pilot/pass.json。
+- c1d4de9abb31863ae7ff1c9b1494fc153980a4e1 为冻结权重后执行配对测试的版本。原始搜索次数及未解实例保存在 jso/records/evaluation/search.csv。

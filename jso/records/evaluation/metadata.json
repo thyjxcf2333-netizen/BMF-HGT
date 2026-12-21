@@ -1,0 +1,11 @@
+{
+  "commit": "c1d4de9abb31863ae7ff1c9b1494fc153980a4e1",
+  "config": "63fcb04b4306be876ac2e0773391ab195f930249e070a2acb7abaa37833724e5",
+  "illegal": 0,
+  "replay_count": 134,
+  "steps": 1660,
+  "weights": {
+    "policy_10.pt": "41f64746b7f7ab4b6de33adc58ef1fabe380e626ba67b1c38a3e6d0f890e37eb",
+    "policy_15.pt": "00dd5f64a1c4ba8dd9b2615c69ef39119ebf8cb9c6bde6b6999f09eb70b80412"
+  }
+}
