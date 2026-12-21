@@ -85,3 +85,4 @@
 ## codex/jso-mapping-timing · 2026-12-21
 
 起点 d31635fb2ce8fa4ca7c09e476b408e844e04aa38，沿用 jso-parameter-audit-v1 的论文和外部图哈希。新结果置于 jso_mapping/。
+- 64f9d609b4ca26e55491f849051ae9e8acd549d9 登记时序、计算与能量的核查条件。
