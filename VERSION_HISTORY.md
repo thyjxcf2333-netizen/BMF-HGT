@@ -99,3 +99,7 @@
 - 65a7105fa7d6b0bf1e7e8a2a0776bd380725c3cb 保存 9 份权重、训练日志与冻结评估程序。独立测试在本提交执行，原始记录见 jso_approx/records/test/。
 - 11a2722392387127c35bfd355e2030ca65dbbb9f 保存 12,600 条独立测试回放、按图配对、分头贡献与区间。
 - 最终报告与独立复跑比对由标签 `jso-approx-reproduction-v1` 定位，使用 `git rev-parse 'jso-approx-reproduction-v1^{commit}'` 查看提交。[复跑与数据字典](jso_approx/reproduction.md)列出上游数据和模型恢复方法。完整历史本地备份 runs/jso_backups/jso-approx-reproduction-v1.bundle，校验值见同名 .sha256。
+
+## phase-jso-ppo-p1-v0 · 2026-12-21
+
+从 71785498dc6affe1eeda8bac4530eec84ac61e00 独立建立 JSO-PPO-P1-V0，本轮新增文件位于 jso_p1_v0/。
