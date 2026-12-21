@@ -57,3 +57,7 @@
 ## phase-lookahead-optimization · 2026-12-20
 
 起点 6b76602。55306a6 固定预算与预实验，2510dbb 归档预实验与训练实现，f40a95e 保存分类头并执行主实验，8bd4688 保存 900 个主回合并启动到达诊断，6ec448a 保存反事实并启动复测，e22d539 保存单进程结果、分析代码和 BMF-HGT 权重副本，a06bb0f 保存配对结果、图和测试。历史权重与报告保持原样。[完整 SHA 和重跑命令](reports/lookahead/reproduce.md)及[分析报告](reports/lookahead/在线决策效率分析报告.md)与本记录同次提交。
+
+## GitHub 私有仓库管理 · 2026-12-21
+
+从前瞻实验提交 `bd379b53f702425526b7913ba22c6f46103e701f` 建立 `codex/github-sync`。本地保留开发分支与历史标签，远端 `main` 用于查看和下载最新完成阶段，`master` 保持 P3 基线。新增[阶段发布脚本](scripts/push_stage.sh)和[项目工作约定](AGENTS.md)。本地临时仓库测试覆盖非私有目标拦截、分支与标签推送、快进更新、分歧拒绝及远端 SHA 核验。实际同步须以 GitHub 远端 SHA 为准。

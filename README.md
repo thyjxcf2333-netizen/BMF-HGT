@@ -1,4 +1,23 @@
-# BMF-HGT 正式仿真环境（P1）
+# BMF-HGT 计算卸载与制造反馈研究
+
+[研究进度](RESEARCH_PROGRESS.md) · [版本与恢复记录](VERSION_HISTORY.md) · [实验配置](configs/) · [算法源码](src/) · [实验报告](reports/)
+
+在 GitHub 查看 `main` 获取最新完成阶段。点击 **Code → Download ZIP** 下载该分支的完整文件快照。需要查看修改内容时打开 **Commits**，需要历史版本时可切换阶段分支或标签。`master` 保留 P3 基线。
+
+| 研究阶段 | 主要结果 |
+|---|---|
+| 可见订单前瞻 | [在线决策效率](reports/lookahead/在线决策效率分析报告.md) · [预算对比图](reports/lookahead/budget.png) · [复现实验](reports/lookahead/reproduce.md) |
+| 动作价值与竞争反馈 | [反事实分析](reports/action_value/README.md) · [PDF](output/pdf/action-value.pdf) |
+| HGT-PPO | [联合决策](reports/hgt_ppo/README.md) · [策略更新诊断](reports/ppo_diagnosis/策略更新机制诊断报告.md) |
+| 高并发及阶段 4.4 | [高并发实验](reports/concurrency/高并发实验分析报告.md) · [机制验证](reports/phase44/阶段4.4实验分析报告.md) |
+
+仓库保留已纳入 Git 的代码、配置、报告、数据和权重。下载的 ZIP 不含 Git 历史、本地 `runs/` 全量运行目录和被忽略的原始资料。复现实验前请核对相应报告中的依赖和权重说明。
+
+### 阶段发布
+
+本地完成实验、更新研究进度并提交后，运行 `bash scripts/push_stage.sh`。已有阶段标签可追加在命令后。脚本依赖已登录的 GitHub CLI 和具备推送权限的 Git 凭据，检查私有可见性后将当前阶段分支与 `main` 一起推送并核对提交。发生分歧时停止，保留两端历史。
+
+## 正式仿真环境（P1）
 
 在项目根目录运行，正式引擎仅依赖 Python 3.10 及以上版本的标准库。单元测试中的旧版对照另需 NumPy。运行命令如下。
 
