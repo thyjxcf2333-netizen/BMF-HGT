@@ -93,3 +93,4 @@
 ## phase-jso-approx-reproduction · 2026-12-21
 
 基于 16cd076f334b9c995b27f5953f95eecace94cc5a，保留 jso、jso_audit、jso_mapping 和 P1。新增 jso_approx 目录。
+- ef42a6f0b2f2589dca261e1e0fe83f4004cdcdf1 固定实验方案，训练前登记数据划分、训练与扩展条件。

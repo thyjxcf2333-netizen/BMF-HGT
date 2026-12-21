@@ -1,0 +1,176 @@
+{
+  "commit": "ef42a6f0b2f2589dca261e1e0fe83f4004cdcdf1",
+  "lock": {
+    "ccr": 1.0,
+    "ccr_mode": "relative dependency multiplier with clipping",
+    "density": 0.3,
+    "embedding": 32,
+    "episodes_per_update": 16,
+    "exact_max_states": 100000,
+    "exit_result": "input_size",
+    "fat": 1.0,
+    "forced_fraction": 0.1,
+    "formal_not_authorized": {
+      "dags_per_repeat": 100,
+      "fig3": [
+        [
+          4,
+          3,
+          15
+        ],
+        [
+          12,
+          3,
+          25
+        ],
+        [
+          20,
+          2,
+          35
+        ]
+      ],
+      "fig4_5_tasks": [
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40
+      ],
+      "fig6_8_ue": [
+        4,
+        8,
+        12,
+        16,
+        20
+      ],
+      "fig9_11_es": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "proposed_repeats": 5
+    },
+    "kb_bits": 8000,
+    "max_es": 5,
+    "max_ue": 20,
+    "normalize_advantage": false,
+    "random_policy_seed": 88401,
+    "ready": "completed",
+    "regularity": 0.5,
+    "requested_repeats": 1,
+    "scope": "pilot only, before any test result",
+    "seed_stride": 1000,
+    "smoke_episodes": 4,
+    "smoke_seed": 410000,
+    "task_slots": 40,
+    "tasks": [
+      10,
+      15
+    ],
+    "time_unit_s": 1.0,
+    "validation_count": 5
+  },
+  "manifest_sha256": "5c00ce0178a92732403b8141391e0236fb51c511433aa2bf1c2ec337dd9e97c6",
+  "paper": {
+    "activation": "ReLU",
+    "batch_size": 512,
+    "dependency_size_kb_range": [
+      20,
+      200
+    ],
+    "downlink_bps": 12000000,
+    "edge_core_cycles_per_s": 3000000000,
+    "edge_cores": 4,
+    "energy_weight": 0.5,
+    "entropy_coef": 0.01,
+    "epsilon": 0.2,
+    "gae_lambda": 0.95,
+    "gamma": 0.99,
+    "hidden_layers": 3,
+    "hidden_width": 256,
+    "kappa": 1.25e-26,
+    "latency_weight": 0.5,
+    "local_cycles_per_s": 1200000000,
+    "lr": 0.0003,
+    "optimizer": "Adam",
+    "rx_w": 1.181,
+    "source": "JSO-PPO tables 2–3 and section 6.3.1",
+    "task_cycles_range": [
+      100000000,
+      1000000000
+    ],
+    "task_size_kb_range": [
+      20,
+      200
+    ],
+    "tx_w": 1.258,
+    "uplink_bps": 12000000,
+    "value_coef": 0.5,
+    "wired_bps": 25000000,
+    "zeta": 3
+  },
+  "pilot": {
+    "device": "cpu",
+    "es_count": 1,
+    "pilot_test_instances": 10,
+    "pilot_training_episodes": 64,
+    "status": "proposed smoke settings, not paper parameters",
+    "tasks_per_ue": 10,
+    "test_instance_seed_start": 300000,
+    "train_instance_seed_start": 100000,
+    "training_seed": 44401,
+    "ue_count": 1,
+    "update_epochs": 4,
+    "validation_instance_seed_start": 200000
+  },
+  "settings": {
+    "base": "16cd076f334b9c995b27f5953f95eecace94cc5a",
+    "batch_graphs": 16,
+    "bootstrap_draws": 5000,
+    "bootstrap_seed": 61106,
+    "expanded_checkpoints": [
+      30,
+      44,
+      58
+    ],
+    "expanded_val_per_size": 24,
+    "local_seed": 61103,
+    "pilot_checkpoints": [
+      0,
+      4,
+      8,
+      12,
+      16
+    ],
+    "pilot_gate": "seed 44401, 10 tasks, sampled validation cost at both updates 12 and 16 lower than initialization; finite PPO logs and legal rollouts",
+    "pilot_updates": 16,
+    "pilot_val_graphs": 64,
+    "primary": "greedy final checkpoint vs HEFT, pair by graph, no validation selection",
+    "seeds": [
+      44401,
+      44402,
+      44403
+    ],
+    "sizes": [
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40
+    ],
+    "source_commit": "ca2685da1e053bedc47d7425e69a3767f0abc9e5",
+    "split_seed": 61102,
+    "test_per_size": 100,
+    "train_order_seed": 61104,
+    "validation_draws": 2,
+    "validation_per_size": 100,
+    "validation_sampling_seed": 61105,
+    "zip_sha256": "ae6e9ccc6ec0f55cf2b5853f1462e62e99c5c513721821557eec7b42ac575d7a"
+  }
+}
