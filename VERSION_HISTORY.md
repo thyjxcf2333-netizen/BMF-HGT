@@ -71,3 +71,4 @@
 - 04e434d8b58f25f24b8ada8e2e02d144859c6108 为冒烟结果及双规模试训练执行版本。权重摘要与代码对应关系见 jso/records/pilot/pass.json。
 - c1d4de9abb31863ae7ff1c9b1494fc153980a4e1 为冻结权重后执行配对测试的版本。原始搜索次数及未解实例保存在 jso/records/evaluation/search.csv。
 - 13ff82d794a233d5852fcaf4f1c9d97db0d1ed69 封存首轮 134 条轨迹。99f853ffa818eb9c78248a864bceb89634994efd 用更紧的下界完成补充搜索，最优性证书与原始表分开存档。
+- 333b1be624984cf8addbca19b05e3c5367c294d4 保存 JSO-PPO 最终核验结果。标签 jso-ppo-pilot-v1 对应[试验报告](jso/README.md)及[恢复方式](jso/reproduce.md)。本机 Git bundle 位于 runs/jso_backups/jso-ppo-pilot-v1.bundle，校验值存于同目录下的 .sha256 文件。
