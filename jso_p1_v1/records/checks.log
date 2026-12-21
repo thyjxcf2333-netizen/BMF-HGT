@@ -2,6 +2,7 @@ test_lock_and_future (jso_p1_v1.test_v1.TestHeads.test_lock_and_future) ... ok
 test_matched_parameters (jso_p1_v1.test_v1.TestHeads.test_matched_parameters) ... ok
 test_pair_scope (jso_p1_v1.test_v1.TestHeads.test_pair_scope) ... ok
 test_symmetry_and_gradient (jso_p1_v1.test_v1.TestHeads.test_symmetry_and_gradient) ... ok
+test_training_batch (jso_p1_v1.test_v1.TestHeads.test_training_batch) ... ok
 test_all_masks_reward_and_queues (jso_p1_v0.test_adapter.Adapter.test_all_masks_reward_and_queues) ... ok
 test_local_only (jso_p1_v0.test_adapter.Adapter.test_local_only) ... ok
 test_lock (jso_p1_v0.test_adapter.Adapter.test_lock) ... ok
@@ -27,6 +28,6 @@ test_multi (jso.tests.test_ppo.Network.test_multi) ... ok
 test_padding (jso.tests.test_ppo.Network.test_padding) ... ok
 
 ----------------------------------------------------------------------
-Ran 27 tests in 2.514s
+Ran 28 tests in 3.492s
 
 OK

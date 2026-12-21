@@ -62,3 +62,14 @@ class TestHeads(TestCase):
         torch.testing.assert_close(t,t1)
         self.assertNotEqual(p[0,0,0].item(),p1[0,0,0].item())
         torch.testing.assert_close(p[0,1:],p1[0,1:])
+
+    def test_training_batch(self):
+        from .core import base
+        from .train import collect
+        width=base.CFG['episodes_per_update']
+        self.assertEqual(width*16,len(IDS['train']))
+        for m in ['V0','A','B','C']:
+            agent=make_agent(m,SEED)
+            _,samples=collect(agent.old,IDS['train'][:width],train=True)
+            logs=agent.update(samples)
+            self.assertEqual((len(samples),len(logs)),(512,4))

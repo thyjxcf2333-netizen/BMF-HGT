@@ -58,7 +58,7 @@ def fit(mode,seed):
     hashes={}
     for k in range(17):
         if k:
-            b=CFG['episodes_per_update']
+            b=base.CFG['episodes_per_update']
             rows,samples=collect(tr.old,IDS['train'][(k-1)*b:k*b],train=True)
             logs=tr.update(samples)
             assert len(samples)==512 and len(logs)==4 and all(math.isfinite(v) for r in logs for v in r.values())
