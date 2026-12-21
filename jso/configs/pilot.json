@@ -1,0 +1,1 @@
+{"status":"proposed smoke settings, not paper parameters","ue_count":1,"es_count":1,"tasks_per_ue":10,"training_seed":44401,"train_instance_seed_start":100000,"validation_instance_seed_start":200000,"test_instance_seed_start":300000,"pilot_test_instances":10,"pilot_training_episodes":64,"update_epochs":4,"device":"cpu"}

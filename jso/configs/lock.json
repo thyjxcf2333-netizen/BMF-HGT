@@ -1,0 +1,14 @@
+{
+ "scope":"pilot only, before any test result",
+ "tasks":[10,15], "max_ue":20, "max_es":5, "task_slots":40,
+ "embedding":32, "time_unit_s":1.0, "normalize_advantage":false,
+ "ready":"completed", "kb_bits":8000, "forced_fraction":0.1,
+ "exit_result":"input_size", "fat":1.0, "density":0.3, "regularity":0.5,
+ "ccr":1.0, "ccr_mode":"relative dependency multiplier with clipping",
+ "seed_stride":1000, "validation_count":5, "episodes_per_update":16,
+ "random_policy_seed":88401, "smoke_seed":410000, "smoke_episodes":4,
+ "exact_max_states":100000, "requested_repeats":1,
+ "formal_not_authorized":{"proposed_repeats":5,"dags_per_repeat":100,
+ "fig3":[[4,3,15],[12,3,25],[20,2,35]],"fig4_5_tasks":[10,15,20,25,30,35,40],
+ "fig6_8_ue":[4,8,12,16,20],"fig9_11_es":[1,2,3,4,5]}
+}
