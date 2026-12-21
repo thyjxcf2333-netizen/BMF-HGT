@@ -1,0 +1,21 @@
+{
+  "code": {
+    "baselines.py": "9c473e0850fd55709580ff2d2a380a8ac6465ca49cc77fcb1db06cedad2e24a9",
+    "common.py": "daf32f31414e68d899f030b04b03eb864ff32c209d6eaf9349bf408222d7974b",
+    "dag.py": "842e0261190f7af88090122997dd9e90e56aa537582392d3d530e0127ddccb93",
+    "env.py": "6c2fba918a360e7935fb688dc07fd0234d45e159b112de06417f629b7d3f080b",
+    "model.py": "63cf16da56a88e1ca07116d4e436a409109cc267b039e463ad147beb70811d90",
+    "ppo.py": "b81d5018b0589333a09e5efd23fc7f924711cb4f71a7079e78afc1b11c3c82b2",
+    "train.py": "48946d8a52176282b086d0f0a8bcad813c22868ea20d92e4c2181425bc9fb57e"
+  },
+  "commit": "04e434d8b58f25f24b8ada8e2e02d144859c6108",
+  "config": "63fcb04b4306be876ac2e0773391ab195f930249e070a2acb7abaa37833724e5",
+  "device": "cpu",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "python": "3.12.14",
+  "torch": "2.7.1+cpu",
+  "weights": {
+    "policy_10.pt": "41f64746b7f7ab4b6de33adc58ef1fabe380e626ba67b1c38a3e6d0f890e37eb",
+    "policy_15.pt": "00dd5f64a1c4ba8dd9b2615c69ef39119ebf8cb9c6bde6b6999f09eb70b80412"
+  }
+}
