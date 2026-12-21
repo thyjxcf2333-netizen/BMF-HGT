@@ -1,0 +1,106 @@
+{
+  "commit": "091f1f90e46186e64e13c5a8ca1e3c7a741c382d",
+  "config": {
+    "base": "bdc5a014921a687aef783b94aa9ab49be5c4796c",
+    "bootstrap_draws": 5000,
+    "bootstrap_seed": 775001,
+    "comparison": [
+      "fcfs",
+      "heft",
+      "ppo"
+    ],
+    "extra": [
+      44402,
+      44403
+    ],
+    "gate": {
+      "max_priority_exclusive": 0.98,
+      "minimum_rotation": 0.99,
+      "require_improvement": [
+        "greedy_12",
+        "greedy_16",
+        "sample_12",
+        "sample_16"
+      ]
+    },
+    "methods": [
+      "V0",
+      "A",
+      "B",
+      "C"
+    ],
+    "name": "JSO-PPO-P1-V1",
+    "node_hidden": 8,
+    "primary": "C",
+    "seed": 44401,
+    "task_hidden": 54,
+    "test": [
+      773001,
+      32
+    ],
+    "test_order_seed": 776001,
+    "train": [
+      751001,
+      128
+    ],
+    "validation": [
+      752001,
+      16
+    ]
+  },
+  "manifest": "7c829beacaa8732286c830f3724c94aeef66518841bcf9042ec5ee7ae1d0444d",
+  "upstream": "05736d733d91e5eb794d0f353f014d13c2ad89ce84f31564d459aef463287fa2",
+  "v0": {
+    "base": "71785498dc6affe1eeda8bac4530eec84ac61e00",
+    "bootstrap_repeats": 5000,
+    "bootstrap_seed": 755001,
+    "checkpoints": [
+      0,
+      4,
+      8,
+      12,
+      16
+    ],
+    "clip_or_penalty": 0.2,
+    "embedding": 32,
+    "entropy_weight": 0.01,
+    "episodes_per_update": 8,
+    "epochs": 4,
+    "extra": [
+      44402,
+      44403
+    ],
+    "first": 44401,
+    "gamma": 1.0,
+    "lambda": 0.95,
+    "layers": 3,
+    "lr": 0.0003,
+    "name": "JSO-PPO-P1-V0",
+    "node_priority_limit": 0.98,
+    "scene": {
+      "edges": 2,
+      "initial": 8,
+      "interval": 2,
+      "n": 16,
+      "pause": 12
+    },
+    "splits": {
+      "test": [
+        753001,
+        32
+      ],
+      "train": [
+        751001,
+        128
+      ],
+      "validation": [
+        752001,
+        16
+      ]
+    },
+    "ticks": 50,
+    "validation_stream": 754001,
+    "value_weight": 0.5,
+    "width": 256
+  }
+}
