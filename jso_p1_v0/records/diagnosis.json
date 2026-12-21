@@ -1,0 +1,33 @@
+{
+  "all_replayed": 288,
+  "both": 496,
+  "commit": "3aa76b23ce946ed34945aa3bccc876e75b7405bc",
+  "decisions": 2048,
+  "fixed_same": 32,
+  "heft_disagreement": 751,
+  "hv_same": 32,
+  "location": {
+    "0": 1438,
+    "1": 314,
+    "2": 296
+  },
+  "mask_priority_hits": 990,
+  "masks": {
+    "0": 555,
+    "01": 150,
+    "012": 308,
+    "02": 425,
+    "1": 207,
+    "12": 107,
+    "2": 296
+  },
+  "multi_task_slot": {
+    "1": 841,
+    "3": 92
+  },
+  "multiple_nodes": 990,
+  "multiple_tasks": 933,
+  "nominal_gap": 3.40745672436751,
+  "positive_gap": 751,
+  "zero_reward": 893
+}
