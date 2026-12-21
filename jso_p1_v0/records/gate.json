@@ -1,0 +1,18 @@
+{
+  "accepted": false,
+  "improved": false,
+  "match": 1.0,
+  "priority": "p012",
+  "scores": {
+    "greedy_0": 38.703125,
+    "greedy_12": 37.03125,
+    "greedy_16": 37.03125,
+    "greedy_4": 37.93359375,
+    "greedy_8": 37.05859375,
+    "sample_0": 37.03515625,
+    "sample_12": 37.0859375,
+    "sample_16": 37.16015625,
+    "sample_4": 37.015625,
+    "sample_8": 37.078125
+  }
+}

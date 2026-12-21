@@ -1,0 +1,31 @@
+{
+  "assessment": {
+    "accepted": false,
+    "improved": false,
+    "match": 1.0,
+    "priority": "p012",
+    "scores": {
+      "greedy_0": 38.703125,
+      "greedy_12": 37.03125,
+      "greedy_16": 37.03125,
+      "greedy_4": 37.93359375,
+      "greedy_8": 37.05859375,
+      "sample_0": 37.03515625,
+      "sample_12": 37.0859375,
+      "sample_16": 37.16015625,
+      "sample_4": 37.015625,
+      "sample_8": 37.078125
+    }
+  },
+  "commit": "78cd5ef408a0abeba3eac66c097b0b6d4a4284e1",
+  "hashes": {
+    "v0_0.pt": "6c5c4a948015a4f67e889a514222f04e312fa5fb776b168eb667fe7602475cf9",
+    "v0_12.pt": "6df9bd0e07a50113d382cdf0cbfcbf5c0cb6fd41bab290dec8c4334a79074406",
+    "v0_16.pt": "25d5888a5b76da596d45f175141bd4d90a51dc79e51cfe8be6dc719782eda278",
+    "v0_4.pt": "5d0000a330575c67a5dba4e92e7ffd9281bd0daad46183b57b7f655328dcdd61",
+    "v0_8.pt": "0fab5d81668972e07cb99f4d751331080894f6f37163e509c8583f72c647196d"
+  },
+  "python": "3.12.14",
+  "seed": 44401,
+  "torch": "2.7.1+cpu"
+}
