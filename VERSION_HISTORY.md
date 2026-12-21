@@ -116,3 +116,5 @@
 - 2bdaf4099f20348b232375fa59a903c06fb0822f 实现模型和掩码。首次启动在更新前因读取批量配置的路径错误中断。日志与初始权重存于本地 runs/jso_v1/startup_2bdaf40，后改为直接读锁定的 V0 配置，四组各执行一次独立批次接口测试后丢弃测试参数。
 - 858cb60a550cab6661ca2927997a3e84111bf5b6 是 44401 全部四组的训练提交。每组五份模型权重由 records/44401_*_frozen.json 绑定，含 SHA-256 和参数量。
 - acfa370eb98500ae7d54fc4494cef56df6271a77 为冻结单种子、门槛、20 份权重和测试入口的版本。新测试的逐单结果、逐步计时和动作保存在 jso_p1_v1/records/test 下，含 224 份 JSON。
+- 9528d2e2fa296d79ae260c536ab431cddf4ac063 归档 224 回合测试和 256 回合优先序替换诊断。另在空目录加载冻结权重复算，八张确定性表逐字节一致。
+- 最终版本以标签 `jso-ppo-p1-v1` 定位，执行 `git rev-parse 'jso-ppo-p1-v1^{commit}'` 获取报告提交。复跑入口 jso_p1_v1/reproduce.sh，内容校验 jso_p1_v1/SHA256SUMS，本地备份 runs/jso_backups/jso-ppo-p1-v1.bundle 及 .sha256。仅 44401，扩训门槛未通过。
