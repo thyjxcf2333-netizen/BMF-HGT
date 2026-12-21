@@ -108,3 +108,7 @@
 - a0fa6b8674d8ab951419069a084aac0b473ff37e 冻结首种子与不扩训决定。固定位置顺序对照仅取自验证集，Hfixed 和 Vfixed 是单种子诊断。
 - 3aa76b23ce946ed34945aa3bccc876e75b7405bc 为独立测试版本，288 个逐步记录各自含场景签名、动作、奖励、单步时间与逐单流动时间。
 - ad789abcce0b4af7fa5b70b26f1c763410d502e9 归档九组回放、配对结果与任务行旋转诊断。最终报告及复跑入口通过标签 `jso-ppo-p1-v0` 定位，查看提交可执行 `git rev-parse 'jso-ppo-p1-v0^{commit}'`。本地完整备份 runs/jso_backups/jso-ppo-p1-v0.bundle，附 .sha256。
+
+## phase-jso-ppo-p1-v1 · 2026-12-21
+
+起点 bdc5a014921a687aef783b94aa9ab49be5c4796c。此前探索归档在本地独立分支 codex/jso-ppo-p1-v1 的 13a6c24，不引入本轮提交历史。

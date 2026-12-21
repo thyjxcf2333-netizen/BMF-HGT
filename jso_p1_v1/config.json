@@ -1,0 +1,10 @@
+{
+  "name":"JSO-PPO-P1-V1", "base":"bdc5a014921a687aef783b94aa9ab49be5c4796c",
+  "seed":44401, "extra":[44402,44403], "methods":["V0","A","B","C"],
+  "comparison":["fcfs","heft","ppo"], "primary":"C",
+  "train":[751001,128],"validation":[752001,16],"test":[773001,32],
+  "task_hidden":54,"node_hidden":8,
+  "gate":{"minimum_rotation":0.99,"max_priority_exclusive":0.98,
+          "require_improvement":["greedy_12","greedy_16","sample_12","sample_16"]},
+  "bootstrap_seed":775001, "bootstrap_draws":5000,"test_order_seed":776001
+}
