@@ -1,0 +1,49 @@
+Python 3.10.12
+3.12.14 2.7.1+cpu
+Local matches 7 / 7
+Same files by index 700
+id early 1 78.2817 59.2458 58.7291 60.0794
+id early 4 79.2482 59.3531 58.8091 61.5662
+id ready 1 122.8863 141.9222 142.0023 141.0885
+id ready 4 118.0348 137.9187 137.9988 135.7412
+id parallel 1 642.5966 623.556 623.0441 624.3944
+id parallel 4 918.7644 896.0462 895.3436 905.7824
+id ready_parallel 1 201.3009 182.265 182.1849 183.0986
+id ready_parallel 4 436.3731 413.5926 413.5197 434.6129
+rank early 1 89.7072 79.1325 78.8449 79.6256
+rank early 4 90.4804 79.2263 78.931 80.5996
+rank ready 1 110.3975 120.9722 120.9807 120.4791
+rank ready 4 99.331 110.5847 110.5932 109.2119
+rank parallel 1 632.5374 621.9628 621.6751 622.4558
+rank parallel 4 921.5109 902.6107 902.0578 919.3898
+rank ready_parallel 1 160.6763 150.1017 150.0932 150.5948
+rank ready_parallel 4 436.5032 415.6567 415.5838 468.1147
+raw_cycles min/max 10506240 174687573 total, below, above, edge mismatch 17500 12928 0 0
+equivalent_cycles min/max 10019531.25 166595051.7654419 total, below, above, edge mismatch 17500 13619 0 0
+equivalent_input_kB min/max 10.01953125 166.5950517654419 total, below, above, edge mismatch 17500 1163 0 0
+equivalent_edge_kB min/max 5.00390625 49.9833984375 total, below, above, edge mismatch 29041 9601 0 0
+equivalent_result_kB min/max 5.0009765625 49.9892578125 total, below, above, edge mismatch 17500 0 0 0
+700 graphs verified with rational arithmetic and unchanged JSO event engine
+4 [2.556, 3.73, 4.937, 6.358, 7.632, 8.725, 10.308] resolution diff 0.004470372605556605
+6 [878.445, 878.445, 878.445, 878.445, 878.445] resolution diff 0.2104967723827258
+7 [3.734, 3.734, 3.734, 3.734, 3.734] resolution diff 0.0015036689522434088
+9 [878.901, 878.901, 878.901, 878.901, 878.901] resolution diff 0.19308280838947667
+10 [3.728, 3.728, 3.728, 3.728, 3.728] resolution diff 0.0
+Effective power 4.2480623073371975
+Original traces 140 actions 1750 fixed-plan validation 400
+10 test 10 pool, path, combined, paper JSO-PPO 412.678 1058.768 1058.768 335.50
+10 validation 5 pool, path, combined, paper JSO-PPO 464.761 1187.859 1187.859 335.50
+15 test 10 pool, path, combined, paper JSO-PPO 607.919 1244.165 1244.165 472.79
+15 validation 5 pool, path, combined, paper JSO-PPO 677.738 1366.352 1366.352 472.79
+test_all_counterfactuals_present (jso_audit.test_audit.TimingChecks) ... ok
+test_chain_upload_overlaps_only_when_allowed (jso_audit.test_audit.TimingChecks) ... ok
+test_max_over_all_exits (jso_audit.test_audit.TimingChecks) ... ok
+test_optimistic_path_ignores_placement (jso_audit.test_audit.TimingChecks) ... ok
+test_published_local (jso_audit.test_audit.TimingChecks) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.020s
+
+OK
+Fresh CSV and PNG identical
+Pilot checksums match and P1/JSO diff clean
