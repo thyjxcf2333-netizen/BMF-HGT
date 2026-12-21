@@ -1,0 +1,11 @@
+{
+  "commit": "bbadc63e761a031a928239eff26b853fe4108ff4",
+  "models": {
+    "model0.pt": "7b5da4b8ef8f0ff5d962f20a82558b9cec14d62bc129b2683439be2b89e4ef85",
+    "model16.pt": "f9cf15d307f5a46db1dbe23f16c962fc22f47f529a3c2bf1ab2462034a18c3bf",
+    "model58.pt": "0ae609726c0f9fff2724a86543d862bb95ffafa4bbf8b82a4c329716bd42ef19"
+  },
+  "seed": 44401,
+  "torch": "2.7.1+cpu",
+  "update": 58
+}

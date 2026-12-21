@@ -1,0 +1,11 @@
+validation 0 greedy/sampled 0.577038 0.740677
+validation 4 greedy/sampled 0.578336 0.728264
+validation 8 greedy/sampled 0.578305 0.698648
+validation 12 greedy/sampled 0.578216 0.689271
+validation 16 greedy/sampled 0.578216 0.654279
+Expansion authorized by locked validation gate
+validation 0 greedy/sampled 0.545085 0.699247
+validation 16 greedy/sampled 0.545152 0.61579
+validation 30 greedy/sampled 0.545214 0.610609
+validation 44 greedy/sampled 0.545322 0.597243
+validation 58 greedy/sampled 0.545644 0.599289

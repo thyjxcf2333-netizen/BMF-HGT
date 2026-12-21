@@ -95,3 +95,4 @@
 基于 16cd076f334b9c995b27f5953f95eecace94cc5a，保留 jso、jso_audit、jso_mapping 和 P1。新增 jso_approx 目录。
 - ef42a6f0b2f2589dca261e1e0fe83f4004cdcdf1 固定实验方案，训练前登记数据划分、训练与扩展条件。
 - ee67cd391b14de7bc25810f54cafc499e204113e 数据清单、约束、旧测试复查与三项规则基准。清单标记的源版本为预先登记提交，实际生成脚本见此提交。
+- bbadc63e761a031a928239eff26b853fe4108ff4 为 44401/44402/44403 的训练代码版本。各 seed 目录下 frozen.json 记录初始、16 轮及 58 轮权重的 SHA-256 和版本。
