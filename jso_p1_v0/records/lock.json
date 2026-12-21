@@ -1,0 +1,134 @@
+{
+  "commit": "8a305ccb537cb6412492311a488179240be5b76b",
+  "config": {
+    "base": "71785498dc6affe1eeda8bac4530eec84ac61e00",
+    "bootstrap_repeats": 5000,
+    "bootstrap_seed": 755001,
+    "checkpoints": [
+      0,
+      4,
+      8,
+      12,
+      16
+    ],
+    "clip_or_penalty": 0.2,
+    "embedding": 32,
+    "entropy_weight": 0.01,
+    "episodes_per_update": 8,
+    "epochs": 4,
+    "extra": [
+      44402,
+      44403
+    ],
+    "first": 44401,
+    "gamma": 1.0,
+    "lambda": 0.95,
+    "layers": 3,
+    "lr": 0.0003,
+    "name": "JSO-PPO-P1-V0",
+    "node_priority_limit": 0.98,
+    "scene": {
+      "edges": 2,
+      "initial": 8,
+      "interval": 2,
+      "n": 16,
+      "pause": 12
+    },
+    "splits": {
+      "test": [
+        753001,
+        32
+      ],
+      "train": [
+        751001,
+        128
+      ],
+      "validation": [
+        752001,
+        16
+      ]
+    },
+    "ticks": 50,
+    "validation_stream": 754001,
+    "value_weight": 0.5,
+    "width": 256
+  },
+  "manifest": "4b889fb1001bdf9fdc76263881ec66c52568685c88322136e382f49ee7780d47",
+  "plant": {
+    "agvs": 2,
+    "base_edge": 2,
+    "edge_speed": [
+      8,
+      9
+    ],
+    "extra": [
+      442006,
+      442007,
+      442008,
+      442009,
+      442010
+    ],
+    "hot_edge": [
+      6,
+      12
+    ],
+    "hot_local": [
+      2,
+      4
+    ],
+    "jitter": 150,
+    "levels": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "load": 20,
+    "local_speed": [
+      3,
+      4
+    ],
+    "modes": [
+      "A",
+      "B"
+    ],
+    "orders": [
+      100,
+      300,
+      600,
+      1000,
+      2000
+    ],
+    "pool": 8,
+    "seeds": [
+      442001,
+      442002,
+      442003,
+      442004,
+      442005
+    ],
+    "stations": 8,
+    "stress": [
+      442011
+    ],
+    "version": "44-synth-v1",
+    "work": [
+      10,
+      26
+    ]
+  },
+  "upstream": {
+    "configs/phase44/scenarios.json": "3b7498c90b16f49821e271b8e760fe2170fb6ae5e20a220f16d1a0cb9e4aefa6",
+    "jso/configs/lock.json": "5396e40f625e80a2812eb81a49837b1c6f91786a5dea86fc561ff27dbb6defc4",
+    "jso/configs/paper.json": "d657d5c6ec9e34182be3ba8fab00524436272db9852df63fe2bd8724a61b93c1",
+    "jso/configs/pilot.json": "88f8a6246e3dacc0c07fc40620b24bdf489e71f48eb65b65edaa8198fba1990d",
+    "jso/model.py": "63cf16da56a88e1ca07116d4e436a409109cc267b039e463ad147beb70811d90",
+    "jso/ppo.py": "b81d5018b0589333a09e5efd23fc7f924711cb4f71a7079e78afc1b11c3c82b2",
+    "src/concurrency/dispatch.py": "e5356d7fa5b0ad3508e0d1e28680c676877aff59cae557228c95c132cbfd650f",
+    "src/concurrency/scenario.py": "26517167cf9601d893ed346379481344c4cfb7c3162736ce50259515c8fe1f8d",
+    "src/env/audit.py": "7afdf18202862ff473b565fe0ba42883521b03b240635531ab842b069884e79e",
+    "src/env/engine.py": "3af2b47b153ebde2edd06b4493a1544f511d2ba7412c4a3d03e8ee817386fc36",
+    "src/env/model.py": "eac5a6d5161eb587f78007bc514dbebedc8444cf0965d4b38dfa5a49b0a80f15",
+    "src/phase44/common.py": "05de0abddd60d8f1c2365fc51984af493edb2a27fc04fdc762b61d54d5d54e59"
+  }
+}
