@@ -133,3 +133,4 @@
 - 3b30250a665091f491481e7d810bb5ce9013ca58 登记方案与场景编号，records/lock.json 对应 176 个签名。训练入口独立收集原始回合，保留每轮分支数据及成本。
 - 0b51b9fafb8ef4cdfb258eb0e9bdd878940d3a9b 为正式训练提交。records 下的 C/A/B_freeze.json 对应各自 5 份模型的 SHA-256，分支与时间开销单独记录。
 - 3f06835bee0304c507db329eba9fd806a83a48e7 对应训练结果及独立验证与梯度审计入口。records/gate.json 固定 A 未通过、B 通过的工程判定。测试不参与判定。
+- b8a761da16639326097a43712137b189ae82e93b 是预登记门槛已判定后的测试入口。records/evaluation.json、test/、sampling.csv 记录未用于调参的 792001–792032，后续仅作归档与描述性审计。
