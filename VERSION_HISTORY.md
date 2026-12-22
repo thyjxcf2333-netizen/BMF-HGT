@@ -125,3 +125,4 @@
 - 8fdc3eecb8e00260c9b85bba3c18211fb16878e6 预登记负载、配对方案和四条采样随机流。单个参考场景先行检查 152 条分支，纳入统一复跑，不重复计数。
 - 1c0d40ff48e2520c9d11a33c36db610a73ac0743 运行 jso_node.experiment。原始输入签名、完整动作、各订单流动时间及多选分支绑定 records/run.json。
 - 4f30ed4fefc673812e45c2bdf3a871436e998ec0 对应 jso_node.credit。记录 2,048 个历史动作及 6,836 个共同采样随机流分支。后续同状态分解和梯度投影只使用归档日志与原权重。
+- b1ea10fd542f6aa7c1720f8a781291d5f58d435f 归档同状态干预、校准比较与首轮梯度审计。最终版本将相关系数统一输出至 12 位小数，复跑 15 份 CSV 一致。执行 `git rev-parse 'jso-p1-node-diagnosis^{commit}'` 定位报告及脚本，内容校验 jso_node/SHA256SUMS，完整本地备份 runs/jso_backups/jso-p1-node-diagnosis.bundle 及 .sha256。

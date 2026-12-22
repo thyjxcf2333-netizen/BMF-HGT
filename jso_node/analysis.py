@@ -185,7 +185,7 @@ def replay():
             active=[r for r in rows if r[key] is not None]
             out[key+'_n']=len(active)
             out[key]=avg(active,key)
-        out['corr']=np.corrcoef([r['sample_adv'] for r in h],[r['node_centered'] for r in h])[0,1]
+        out['corr']=round(float(np.corrcoef([r['sample_adv'] for r in h],[r['node_centered'] for r in h])[0,1]),12)
         stats.append(out)
     write('signal',stats)
 
