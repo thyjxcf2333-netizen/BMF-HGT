@@ -1,0 +1,159 @@
+{
+  "commit": "f0734e26a61b54af07388d580a100d1477ede7c5",
+  "inputs": "cff5b800382750de53089f757081e28aec384f0060fd8fd4fb3fff9c29cef8cd",
+  "frozen": {
+    "jso_p1_v0/SHA256SUMS": "05736d733d91e5eb794d0f353f014d13c2ad89ce84f31564d459aef463287fa2",
+    "jso_p1_v1/SHA256SUMS": "acea7142b83f38923207f2ff5d04e37378c95867b5babf5e40d8797daa3a676d",
+    "jso_p1_v2/SHA256SUMS": "e86bd8552f59fd759691a52ffebdeb6c6c8a4d20dfef3e586d7a92bc64388c6f",
+    "jso_node/SHA256SUMS": "299cd2d31bf54d34349dd36cf3904524507a993c27985c113212376e05290183",
+    "src/env/engine.py": "3af2b47b153ebde2edd06b4493a1544f511d2ba7412c4a3d03e8ee817386fc36",
+    "src/env/model.py": "eac5a6d5161eb587f78007bc514dbebedc8444cf0965d4b38dfa5a49b0a80f15",
+    "src/env/audit.py": "7afdf18202862ff473b565fe0ba42883521b03b240635531ab842b069884e79e",
+    "src/concurrency/dispatch.py": "e5356d7fa5b0ad3508e0d1e28680c676877aff59cae557228c95c132cbfd650f",
+    "src/concurrency/scenario.py": "26517167cf9601d893ed346379481344c4cfb7c3162736ce50259515c8fe1f8d",
+    "configs/phase44/scenarios.json": "3b7498c90b16f49821e271b8e760fe2170fb6ae5e20a220f16d1a0cb9e4aefa6",
+    "src/phase44/common.py": "05de0abddd60d8f1c2365fc51984af493edb2a27fc04fdc762b61d54d5d54e59",
+    "jso_node/records/interventions.csv": "8dccc3edab4c7e3a4e6d33613a315935a59e76608e9addb18949819868410250"
+  },
+  "config": {
+    "base": "1da8d9812ce6679af7a65e61f70a9304299e398d",
+    "orders": 16,
+    "edges": 2,
+    "loads": {
+      "low": {
+        "initial": 1,
+        "interval": 10,
+        "pause": 10
+      },
+      "reference": {
+        "initial": 8,
+        "interval": 2,
+        "pause": 12
+      },
+      "burst": {
+        "initial": 16,
+        "interval": 2,
+        "pause": 12
+      }
+    },
+    "dev": [
+      811001,
+      32
+    ],
+    "test": [
+      812001,
+      48
+    ],
+    "workers": 8,
+    "planner": "all legal nodes, one visible nominal FCFS+EFT continuation per node, EFT wins ties",
+    "random_repeats": 8,
+    "random_seed": 813001,
+    "run_order": 814001,
+    "bootstrap_seed": 815001,
+    "draws": 5000,
+    "risk": {
+      "min_rate": 0.2,
+      "max_rate": 0.45,
+      "max_cost": 0.5,
+      "cuts": {
+        "gap": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "work": [
+          14,
+          18,
+          22
+        ],
+        "stage": [
+          0,
+          1,
+          4
+        ],
+        "local_speed": [
+          2
+        ],
+        "edge_choice": [
+          0
+        ],
+        "alternatives": [
+          2
+        ],
+        "active": [
+          2,
+          4,
+          8,
+          12
+        ],
+        "ready": [
+          1,
+          2,
+          4
+        ],
+        "edge_busy": [
+          0,
+          1
+        ],
+        "pending": [
+          0,
+          1
+        ],
+        "uploading": [
+          0,
+          1
+        ],
+        "wait": [
+          0,
+          1,
+          2
+        ],
+        "rivals": [
+          0,
+          1,
+          3
+        ],
+        "manufactured": [
+          0
+        ],
+        "machine_busy": [
+          0
+        ],
+        "machine_wait": [
+          0
+        ],
+        "production": [
+          4,
+          8,
+          12
+        ],
+        "slack": [
+          0,
+          1,
+          2
+        ],
+        "remaining": [
+          4,
+          8,
+          16,
+          24
+        ]
+      }
+    },
+    "cost_bins": [
+      4,
+      12,
+      24
+    ],
+    "gate": {
+      "precision_lift": 1.2,
+      "min_coverage": 0.5,
+      "match_tolerance": 0.15,
+      "max_step_share": 0.55,
+      "max_time_share": 0.75,
+      "retain": 0.75
+    }
+  }
+}
