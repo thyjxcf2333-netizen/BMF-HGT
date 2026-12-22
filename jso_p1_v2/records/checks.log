@@ -1,0 +1,36 @@
+test_center (jso_p1_v2.test_v2.TestCredit.test_center) ... ok
+test_head_isolation (jso_p1_v2.test_v2.TestCredit.test_head_isolation) ... ok
+test_independent_data_and_updates (jso_p1_v2.test_v2.TestCredit.test_independent_data_and_updates) ... ok
+test_lock_and_future (jso_p1_v1.test_v1.TestHeads.test_lock_and_future) ... ok
+test_matched_parameters (jso_p1_v1.test_v1.TestHeads.test_matched_parameters) ... ok
+test_pair_scope (jso_p1_v1.test_v1.TestHeads.test_pair_scope) ... ok
+test_symmetry_and_gradient (jso_p1_v1.test_v1.TestHeads.test_symmetry_and_gradient) ... ok
+test_training_batch (jso_p1_v1.test_v1.TestHeads.test_training_batch) ... ok
+test_all_masks_reward_and_queues (jso_p1_v0.test_adapter.Adapter.test_all_masks_reward_and_queues) ... ok
+test_local_only (jso_p1_v0.test_adapter.Adapter.test_local_only) ... ok
+test_lock (jso_p1_v0.test_adapter.Adapter.test_lock) ... ok
+test_no_private_future (jso_p1_v0.test_adapter.Adapter.test_no_private_future) ... ok
+test_soft_penalty_and_masks (jso_p1_v0.test_adapter.Adapter.test_soft_penalty_and_masks) ... ok
+test_agv_and_machine_competition (tests.test_sim.Events.test_agv_and_machine_competition) ... ok
+test_bandwidth_and_heterogeneity (tests.test_sim.Events.test_bandwidth_and_heterogeneity) ... ok
+test_chain_and_local_safety (tests.test_sim.Events.test_chain_and_local_safety) ... ok
+test_empty_gap_and_downstream_release (tests.test_sim.Events.test_empty_gap_and_downstream_release) ... ok
+test_invalid_input (tests.test_sim.Events.test_invalid_input) ... ok
+test_no_cpu_reservation_and_busy_mask (tests.test_sim.Events.test_no_cpu_reservation_and_busy_mask) ... ok
+test_physical_only (tests.test_sim.Events.test_physical_only) ... ok
+test_transfer_overlap_fifo_and_reward (tests.test_sim.Events.test_transfer_overlap_fifo_and_reward) ... ok
+test_branch_midflight_and_overdue (tests.test_sim.Information.test_branch_midflight_and_overdue) ... ok
+test_branch_reconstruction (tests.test_sim.Information.test_branch_reconstruction) ... ok
+test_hidden_arrivals_and_unknown_durations (tests.test_sim.Information.test_hidden_arrivals_and_unknown_durations) ... ok
+test_reproducible_and_scalable (tests.test_sim.Information.test_reproducible_and_scalable) ... ok
+test_reference_actions_and_task_times (tests.test_sim.Legacy.test_reference_actions_and_task_times) ... ok
+test_advantage (jso.tests.test_ppo.Network.test_advantage) ... ok
+test_gradient_and_sync (jso.tests.test_ppo.Network.test_gradient_and_sync) ... ok
+test_masks_joint_and_ratio (jso.tests.test_ppo.Network.test_masks_joint_and_ratio) ... ok
+test_multi (jso.tests.test_ppo.Network.test_multi) ... ok
+test_padding (jso.tests.test_ppo.Network.test_padding) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 5.363s
+
+OK

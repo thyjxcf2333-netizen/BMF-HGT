@@ -1,0 +1,117 @@
+{
+  "budget": {
+    "base": "71785498dc6affe1eeda8bac4530eec84ac61e00",
+    "bootstrap_repeats": 5000,
+    "bootstrap_seed": 755001,
+    "checkpoints": [
+      0,
+      4,
+      8,
+      12,
+      16
+    ],
+    "clip_or_penalty": 0.2,
+    "embedding": 32,
+    "entropy_weight": 0.01,
+    "episodes_per_update": 8,
+    "epochs": 4,
+    "extra": [
+      44402,
+      44403
+    ],
+    "first": 44401,
+    "gamma": 1.0,
+    "lambda": 0.95,
+    "layers": 3,
+    "lr": 0.0003,
+    "name": "JSO-PPO-P1-V0",
+    "node_priority_limit": 0.98,
+    "scene": {
+      "edges": 2,
+      "initial": 8,
+      "interval": 2,
+      "n": 16,
+      "pause": 12
+    },
+    "splits": {
+      "test": [
+        753001,
+        32
+      ],
+      "train": [
+        751001,
+        128
+      ],
+      "validation": [
+        752001,
+        16
+      ]
+    },
+    "ticks": 50,
+    "validation_stream": 754001,
+    "value_weight": 0.5,
+    "width": 256
+  },
+  "commit": "3b30250a665091f491481e7d810bb5ce9013ca58",
+  "config": {
+    "audit_random": 794001,
+    "audit_updates": [
+      1,
+      5,
+      9,
+      13
+    ],
+    "base": "af1939f176bdbcc59f21d63a9b9081ca369d365e",
+    "bootstrap": 798001,
+    "gate": {
+      "checkpoints": [
+        12,
+        16
+      ],
+      "max_fixed_exclusive": 0.98,
+      "min_positive_gradients": 3
+    },
+    "methods": [
+      "C",
+      "A",
+      "B"
+    ],
+    "references": [
+      "eft",
+      "fcfs",
+      "heft",
+      "ppo"
+    ],
+    "resamples": 5000,
+    "seed": 44401,
+    "streams": 2,
+    "test": [
+      792001,
+      32
+    ],
+    "test_order": 797001,
+    "test_random": [
+      796001,
+      796002,
+      796003,
+      796004
+    ],
+    "train": [
+      751001,
+      128
+    ],
+    "train_random": 793001,
+    "validation": [
+      791001,
+      16
+    ],
+    "validation_random": [
+      795001,
+      795002,
+      795003,
+      795004
+    ],
+    "workers": 8
+  },
+  "inputs": "8179b4524affafe3997b83243f17868273fa4539d92dad06c4b22777807a37d5"
+}
