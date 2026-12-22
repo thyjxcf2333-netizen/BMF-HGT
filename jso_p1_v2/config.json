@@ -1,0 +1,10 @@
+{
+ "base":"af1939f176bdbcc59f21d63a9b9081ca369d365e",
+ "methods":["C","A","B"],"references":["eft","fcfs","heft","ppo"],
+ "seed":44401,"train":[751001,128],"validation":[791001,16],"test":[792001,32],
+ "streams":2,"train_random":793001,"audit_random":794001,"workers":8,
+ "validation_random":[795001,795002,795003,795004],
+ "test_random":[796001,796002,796003,796004],
+ "audit_updates":[1,5,9,13],"test_order":797001,"bootstrap":798001,"resamples":5000,
+ "gate":{"max_fixed_exclusive":0.98,"min_positive_gradients":3,"checkpoints":[12,16]}
+}
