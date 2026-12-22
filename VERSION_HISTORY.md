@@ -139,3 +139,4 @@
 ## codex/eft-selective-lookahead · 2026-12-22
 
 - 起点 1da8d9812ce6679af7a65e61f70a9304299e398d。P1 和 JSO-PPO 系列保持冻结。仅在 eft_study 中开发与归档，无新训练。
+- ceee285a60bb3063f694e444075a126f873d1869 登记划分、目标、预算和门槛。补充 FCFS 标签使用原模拟器深拷贝，在线仅接收原观察。
