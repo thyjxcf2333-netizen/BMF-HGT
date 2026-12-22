@@ -144,3 +144,4 @@
 - f0734e26a61b54af07388d580a100d1477ede7c5 生成签名、历史回算及开发集标签。在线计划仅按当前可见订单和名义工时模拟，开发集校准随机触发预算。
 - ad094f878823b962aa2c1ab73dbe7130d347a862 为风险筛选和开发集随机对照预算校准版本。records/freeze.json 记录决策源码、开发数据哈希、条件及概率。锁定后不再调整。
 - fa990342ace5c8e5b7be7a589881dda0d24d8277 为测试运行及冻结规则版本。记录 test_labels、test_branches、test_history、episodes、trace 和 evaluation，原始计时来自单工作进程逐回合测量。
+- 98217f739a4d57faaba8e77d7c03a40cfd18bff6 归档未调参的测试集闭环、置信区间与门槛判定。最终报告版本由 `git rev-parse 'eft-selective-lookahead-v1^{commit}'` 定位。校验 eft_study/SHA256SUMS，复跑入口 eft_study/reproduce.sh，本地完整备份 runs/jso_backups/eft-selective-lookahead-v1.bundle 及 .sha256。
