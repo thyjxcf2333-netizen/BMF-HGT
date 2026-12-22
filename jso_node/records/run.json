@@ -1,0 +1,56 @@
+{
+  "commit": "1c0d40ff48e2520c9d11a33c36db610a73ac0743",
+  "config": {
+    "base": "f0d0014117ed8f48dd9bc4c42d53c92bb30de532",
+    "bootstrap_repeats": 5000,
+    "bootstrap_seed": 783001,
+    "calibration": 8,
+    "case_start": 781001,
+    "cases": 32,
+    "checkpoint": 16,
+    "edges": 2,
+    "loads": {
+      "burst": {
+        "initial": 16,
+        "interval": 2,
+        "pause": 12
+      },
+      "low": {
+        "initial": 1,
+        "interval": 10,
+        "pause": 10
+      },
+      "reference": {
+        "initial": 8,
+        "interval": 2,
+        "pause": 12
+      }
+    },
+    "network": "C",
+    "orders": 16,
+    "stream_seed": 782001,
+    "streams": 4,
+    "training_seed": 44401,
+    "training_snapshots": [
+      0,
+      4,
+      8,
+      12
+    ],
+    "workers": 8
+  },
+  "model_manifest": {
+    "commit": "858cb60a550cab6661ca2927997a3e84111bf5b6",
+    "hashes": {
+      "44401_C_0.pt": "3e5b536d3d9d8fcc89be98e7837066c80d64c9acea11bd715bda5423fb5c97ff",
+      "44401_C_12.pt": "f3b19fa286493da16836c0e8d42082084e4ab650ddab92335d1473b8377a39ee",
+      "44401_C_16.pt": "496e175a16a43c4b0db11b2f593b6cf8520455d5674fc0510eafdad29d8671c1",
+      "44401_C_4.pt": "fbed6bec4d114ba2f7c6cad6fb8dca26e29b4b1f3f090714d18b41914fc4d6df",
+      "44401_C_8.pt": "47b8adb121c2478011991409af6b8eb5e26b5186b8eb71f850fa64ae50ce8aba"
+    },
+    "parameters": 229715,
+    "torch": "2.7.1+cpu"
+  },
+  "python": "3.12.14",
+  "torch": "2.7.1+cpu"
+}
