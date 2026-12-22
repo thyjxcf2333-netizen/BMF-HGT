@@ -1,0 +1,14 @@
+{
+  "commit": "fa990342ace5c8e5b7be7a589881dda0d24d8277",
+  "checks": {
+    "precision": true,
+    "coverage": true,
+    "budget": true,
+    "retention": false,
+    "step_saving": true,
+    "time_saving": true,
+    "beat_A": false,
+    "beat_C": false
+  },
+  "passed": false
+}
