@@ -1,0 +1,13 @@
+C 1 -0.6738500595092773 -0.6738500595092773
+C 5 -0.45015978813171387 -0.45015978813171387
+C 9 0.23800751566886902 0.23800751566886902
+C 13 -0.9284722805023193 -0.9284722805023193
+A 1 -0.6738500595092773 0.8357589244842529
+A 5 0.13818000257015228 0.9923840761184692
+A 9 0.21464525163173676 0.9135078191757202
+A 13 -0.9474446773529053 0.991462230682373
+B 1 -0.6738500595092773 0.9912081956863403
+B 5 0.2076299637556076 0.0993245393037796
+B 9 0.25313615798950195 0.9824861884117126
+B 13 -0.9284337759017944 0.9858257174491882
+{'A': {'checks': {'nonfixed': False, 'positive': True, 'gradient_gain': True, 'greedy_12_init': True, 'greedy_12_C': False, 'greedy_16_init': True, 'greedy_16_C': False, 'sample_12_init': True, 'sample_12_C': True, 'sample_16_init': True, 'sample_16_C': True}, 'passed': False}, 'B': {'checks': {'nonfixed': True, 'positive': True, 'gradient_gain': True, 'greedy_12_init': True, 'greedy_12_C': True, 'greedy_16_init': True, 'greedy_16_C': True, 'sample_12_init': True, 'sample_12_C': True, 'sample_16_init': True, 'sample_16_C': True}, 'passed': True}}

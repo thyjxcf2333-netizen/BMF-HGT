@@ -1,0 +1,37 @@
+{
+  "commit": "3f06835bee0304c507db329eba9fd806a83a48e7",
+  "results": {
+    "A": {
+      "checks": {
+        "gradient_gain": true,
+        "greedy_12_C": false,
+        "greedy_12_init": true,
+        "greedy_16_C": false,
+        "greedy_16_init": true,
+        "nonfixed": false,
+        "positive": true,
+        "sample_12_C": true,
+        "sample_12_init": true,
+        "sample_16_C": true,
+        "sample_16_init": true
+      },
+      "passed": false
+    },
+    "B": {
+      "checks": {
+        "gradient_gain": true,
+        "greedy_12_C": true,
+        "greedy_12_init": true,
+        "greedy_16_C": true,
+        "greedy_16_init": true,
+        "nonfixed": true,
+        "positive": true,
+        "sample_12_C": true,
+        "sample_12_init": true,
+        "sample_16_C": true,
+        "sample_16_init": true
+      },
+      "passed": true
+    }
+  }
+}
