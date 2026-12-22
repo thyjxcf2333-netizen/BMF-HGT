@@ -131,3 +131,4 @@
 
 - 基准 af1939f176bdbcc59f21d63a9b9081ca369d365e。P1、V0、V1、节点诊断归档校验通过。V2 仅在 jso_p1_v2 下独立开发，保留旧版本。
 - 3b30250a665091f491481e7d810bb5ce9013ca58 登记方案与场景编号，records/lock.json 对应 176 个签名。训练入口独立收集原始回合，保留每轮分支数据及成本。
+- 0b51b9fafb8ef4cdfb258eb0e9bdd878940d3a9b 为正式训练提交。records 下的 C/A/B_freeze.json 对应各自 5 份模型的 SHA-256，分支与时间开销单独记录。

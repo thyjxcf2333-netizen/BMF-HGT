@@ -1,0 +1,13 @@
+{
+  "commit": "0b51b9fafb8ef4cdfb258eb0e9bdd878940d3a9b",
+  "parameters": 229715,
+  "python": "3.12.14",
+  "torch": "2.7.1+cpu",
+  "weights": {
+    "0": "ef0336bd8bca896fa25879771a452cdbb0adc93da0db73a7aa2dc1e01dedf245",
+    "4": "7a70a9b9a17e414c4eee8f947a485ee865a50d94cbf709d6afe54df5f51675c8",
+    "8": "27cf45c257725b2f366ca228cac40e23bb003966760da44ad0f52dbfc79f33be",
+    "12": "6c46445686622f9af76012218243aeeaf8d749f31be170d22976424216d55ee8",
+    "16": "23050489501fbebe3d23e93e5142922ad56880af304a72aaad6c50fb6b54e690"
+  }
+}
