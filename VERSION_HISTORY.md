@@ -134,3 +134,4 @@
 - 0b51b9fafb8ef4cdfb258eb0e9bdd878940d3a9b 为正式训练提交。records 下的 C/A/B_freeze.json 对应各自 5 份模型的 SHA-256，分支与时间开销单独记录。
 - 3f06835bee0304c507db329eba9fd806a83a48e7 对应训练结果及独立验证与梯度审计入口。records/gate.json 固定 A 未通过、B 通过的工程判定。测试不参与判定。
 - b8a761da16639326097a43712137b189ae82e93b 是预登记门槛已判定后的测试入口。records/evaluation.json、test/、sampling.csv 记录未用于调参的 792001–792032，后续仅作归档与描述性审计。
+- 79da99e177646b7f646d944a58302063b32dc93e 归档测试和动作分层。最终报告由 `git rev-parse 'jso-ppo-p1-v2^{commit}'` 定位。校验清单 jso_p1_v2/SHA256SUMS，复跑入口 jso_p1_v2/reproduce.sh，完整备份 runs/jso_backups/jso-ppo-p1-v2.bundle 及 .sha256。独立加载冻结权重后 9 份表及 224 条轨迹复现。
