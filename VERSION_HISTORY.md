@@ -118,3 +118,7 @@
 - acfa370eb98500ae7d54fc4494cef56df6271a77 为冻结单种子、门槛、20 份权重和测试入口的版本。新测试的逐单结果、逐步计时和动作保存在 jso_p1_v1/records/test 下，含 224 份 JSON。
 - 9528d2e2fa296d79ae260c536ab431cddf4ac063 归档 224 回合测试和 256 回合优先序替换诊断。另在空目录加载冻结权重复算，八张确定性表逐字节一致。
 - 最终版本以标签 `jso-ppo-p1-v1` 定位，执行 `git rev-parse 'jso-ppo-p1-v1^{commit}'` 获取报告提交。复跑入口 jso_p1_v1/reproduce.sh，内容校验 jso_p1_v1/SHA256SUMS，本地备份 runs/jso_backups/jso-ppo-p1-v1.bundle 及 .sha256。仅 44401，扩训门槛未通过。
+
+## codex/jso-p1-node-diagnosis · 2026-12-22
+
+- 基准 f0d0014117ed8f48dd9bc4c42d53c92bb30de532（jso-ppo-p1-v1）。所有诊断独立保存在 jso_node，原模拟器、训练实现与模型权重保持不变。
