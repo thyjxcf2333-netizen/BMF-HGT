@@ -1,0 +1,7 @@
+load_a,load_b,suffix,n,flips,rate
+low,reference,C,500,119,0.238
+low,burst,C,345,102,0.2956521739130435
+reference,burst,C,312,118,0.3782051282051282
+low,reference,eft,500,148,0.296
+low,burst,eft,345,115,0.3333333333333333
+reference,burst,eft,312,141,0.4519230769230769
