@@ -12,7 +12,7 @@ def events(env):
     # Full event table after termination, sorted by order ID, then task.
     obs=env.observe()
     return dict(arrivals=' '.join(str(o.arrival) for o in obs.orders),
-        traces=';'.join(','.join(map(str,r[2:])) for r in obs.tasks))
+        traces=';'.join(','.join(map(str,(r.kind,r.ready,r.assigned,r.resource,r.uploaded,r.start,r.end,r.done))) for r in obs.tasks))
 
 
 def fork(env,b):
@@ -160,7 +160,10 @@ def execute(split):
     jobs=[]
     if split=='history':
         pairs=oldpairs()
-        write('matches.csv',pairs)
+        if (OUT/'matches.csv').exists():
+            assert read('matches.csv')==[{k:str(v) for k,v in r.items()} for r in pairs]
+        else:
+            write('matches.csv',pairs)
         bycase=defaultdict(set)
         for r in pairs:
             bycase[r['load'],r['case']].add(r['step'])
