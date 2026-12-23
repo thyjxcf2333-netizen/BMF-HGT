@@ -1,0 +1,13 @@
+{
+  "commit": "a4918cc09c3f01536d247272af729e3160fc0063",
+  "margin": 0,
+  "code": {
+    "common.py": "012d162b4db7f9a3c016ff1d7b5a021c5d733b7765162ec56f615a26a4adf802",
+    "predict.py": "f5609e0b6c0a15aa957ea118b8a4dcba244da2f4bec5894846602f52da5f6fdc",
+    "experiment.py": "1047c06bf3b8f9d5e6a75519ee894c7211f95744b35c70835038ec130f7e7597",
+    "config.json": "b760b0962310b7e7a8fd23b6aabd28d6f6d97b5a40d0aec87bc2e856f8003bdd",
+    "protocol.md": "22dde72433837b908c4fd15f59298de6e7ce377a6e84b666d017190991327ff3"
+  },
+  "source": "8022702abe8d626c4b4e956b3b57bae53d9b3a16e3f8c74684cae05269bddfe7",
+  "protocol": "22dde72433837b908c4fd15f59298de6e7ce377a6e84b666d017190991327ff3"
+}
