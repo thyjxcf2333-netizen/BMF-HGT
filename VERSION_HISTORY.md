@@ -152,3 +152,5 @@
 - a19d04db849aa05eea6cb1f24d65a57a927ade22 预登记。arrival_cf/records/manifest.json 绑定历史生成时的版本、开发数据及依赖摘要。
 - a4918cc09c3f01536d247272af729e3160fc0063 为参数冻结集回放提交。records/freeze_run.json 记录代码 SHA-256，冻结阈值及原始表哈希见 records/frozen.json。
 - 5a77756c2358e5cd551fe4720e5fe6a5a624758c 绑定独立测试运行与冻结阈值，逐候选成本和原始扰动种子索引见 records/test_candidates.csv 与 test_effort.csv。测试前后模拟器、历史库、预测模块摘要一致。
+- 2aff99bf5d092dc683b5160647910f59a1f6890b 保存盲测结果及配对统计。最终标签 arrival-counterfactual-v1，分支 codex/arrival-counterfactual。验收未通过，未调整策略。运行 bash arrival_cf/reproduce.sh 可在新目录复验，阶段源码、报告和记录的校验值见 arrival_cf/SHA256SUMS。
+- 本地完整版本包 runs/jso_backups/arrival-counterfactual-v1.bundle，阶段文件摘录 runs/jso_backups/arrival-counterfactual-v1.zip，均附同名 .sha256。恢复时可用 git clone -b codex/arrival-counterfactual runs/jso_backups/arrival-counterfactual-v1.bundle 新目录。远端公开时按 AGENTS.md 保留本地版本，禁止向公开仓库同步。
