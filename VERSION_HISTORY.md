@@ -173,3 +173,5 @@
 - aa9ea259ecd89219ce7b216469671e16e75fbc42 首次旧样本记录时，新导出器把 Trace 数据类当成元组，写出第一条轨迹前中断。修正为显式字段导出，复核已写的配对清单后继续。未接触独立测试。
 - 59d89a895ba87e3301f5b9c9b1a5e1fff04f78bc 执行 E11、开发与冻结集。旧数据、开发、冻结分别验证 433、348、342 条完整事件表。
 - 06f54d46c591272836adb6b22b7e38495aec649b 固定评分和统计脚本。b09d414e198081a0d205a61feb27df93933fee01 在测试前提交 sealed.json，E12 和 E13 使用同一冻结版本，各执行一次。
+- dea322c9846a8681c33b64bb7c55cf44be06cbbd 保存独立候选、逐事件记录、预算和 G2 判定。最终分支 codex/joint-mechanism、标签 joint-mechanism-v1。阶段完整性检查 bash joint_study/reproduce.sh verify。
+- 本地 runs/jso_backups/joint-mechanism-v1.bundle 与同名 .sha256、阶段资料 joint-mechanism-v1.zip 及 .sha256。完整恢复命令 git clone -b codex/joint-mechanism runs/jso_backups/joint-mechanism-v1.bundle 新目录。若需基准，在独立目录用 git clone -b codex/decision-information runs/jso_backups/pre-joint-532a5e6.bundle 基准目录。旧版本及原手册均未改动。

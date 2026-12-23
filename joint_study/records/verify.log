@@ -1,0 +1,10 @@
+reference positive alerts 9 better/tied/worse 8 1 0 sum of paired differences 3.8125
+reference negative alerts 13 better/tied/worse 1 2 10 sum of paired differences -4.625
+reference all alerts 22 better/tied/worse 9 3 10 sum of paired differences -0.8125
+burst positive alerts 21 better/tied/worse 20 0 1 sum of paired differences 6.375
+burst negative alerts 11 better/tied/worse 1 2 8 sum of paired differences -5.6875
+burst all alerts 32 better/tied/worse 21 2 9 sum of paired differences 0.6875
+all positive alerts 30 better/tied/worse 28 1 1 sum of paired differences 10.1875
+all negative alerts 24 better/tied/worse 2 4 18 sum of paired differences -10.3125
+all all alerts 54 better/tied/worse 30 5 19 sum of paired differences -0.125
+verified 1024 states 640 episodes 40960 decisions
