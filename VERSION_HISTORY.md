@@ -168,3 +168,4 @@
 
 - 基准 532a5e66dfd93e7e2e7f93ebfe339e9ca7a1bb97，codex/decision-information，原工作树干净。执行前创建并验证 runs/jso_backups/pre-joint-532a5e6.bundle 及同名 .sha256。新分支 codex/joint-mechanism。
 - 916b5bbe2ad9f3ca221c198b591b4d1c5c796977 冻结 M0 审查、H0–H3 与 E10–E13 预算、判定和停止条件。
+- debbacbba03a09376e723e4faf9cdb00f798a8b7 首轮 E10 的 13 项 P1 测试通过，新诊断适配器误将 plan 输出的“节点编号:总成本”直接转整数，在公开输入小例报错，未开始历史及独立比较。只修正读值解析，按返回顺序保留完整动作键。

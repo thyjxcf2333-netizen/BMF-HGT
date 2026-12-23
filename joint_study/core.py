@@ -42,7 +42,7 @@ def probe(obs):
         return a,s,{a:0},dict.fromkeys(s,a),0,0
     _,steps,vals=plan(obs,a,opts)
     assert steps==visible_work(obs)*len(opts)
-    v=dict(zip(opts,map(int,vals.split()),strict=True))
+    v=dict(zip(opts,(int(x.split(':')[1]) for x in vals.split()),strict=True))
     picks={k:choose(g,v,a,s['U']) for k,g in s.items()}
     return a,s,v,picks,len(opts),steps
 
