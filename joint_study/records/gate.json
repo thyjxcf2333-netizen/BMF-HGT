@@ -1,0 +1,14 @@
+{
+  "commit": "b09d414e198081a0d205a61feb27df93933fee01",
+  "checks": {
+    "bonus": true,
+    "detection": true,
+    "time": true,
+    "vs_R": true,
+    "vs_T": false,
+    "vs_N": false
+  },
+  "passed": false,
+  "steps": 2051969,
+  "seconds": 22.836626483942382
+}
