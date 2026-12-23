@@ -160,3 +160,4 @@
 - 基准 132316d5e4b1c9bce0d98a14d14ab1cba6262060，执行前完整备份 runs/jso_backups/pre-decision-info-132316d.bundle 与同名 .sha256 已验证。分支 codex/decision-information。
 - 3057d526debff0e57837ec5a3596a15d8cbc8118 预登记特征分组、训练预算、独立离线与闭环数据、联合动作空间抽查及停止规则。
 - 9d827e095dcb1fcbb3dfb15a6d009e2142b6c2c9 是训练时源码，decision_info/records/lock.json 记录 P1 与各模块哈希、场景清单及权重摘要。
+- 60118afbc450be12c3b4573c35d7736d183aa7c1 为独立评估前权重与训练集冻结版本。离线与闭环两批原始数据和验收判断记录于 decision_info/records。

@@ -1,0 +1,11 @@
+{
+  "commit": "60118afbc450be12c3b4573c35d7736d183aa7c1",
+  "checks": {
+    "mae_reduction": false,
+    "rank_gain": false,
+    "flow_reduction": false,
+    "harmful": true,
+    "flow_ci": false
+  },
+  "passed": false
+}
