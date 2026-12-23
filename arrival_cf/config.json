@@ -1,0 +1,10 @@
+{
+ "base":"fefc5636acd1a09f914d928656cd8da25d3bf8cc",
+ "date":"2026-12-23",
+ "development":[831001,64],"freeze":[832001,12],"test":[833001,32],
+ "orders":16,"tasks":4,"edges":2,
+ "loads":{"low":{"initial":1,"pause":10,"interval":10},"reference":{"initial":8,"pause":12,"interval":2},"burst":{"initial":16,"pause":12,"interval":2}},
+ "worlds":4,"arrival_rng":834001,"service_rng":835001,"order_rng":836001,
+ "bootstrap":837001,"draws":5000,"workers":10,
+ "margins":[0,0.0625,0.125,0.25],"gate":{"relative_mae":0.02,"recall_tolerance":0.03,"step_tolerance":0.01}
+}
