@@ -1,0 +1,8 @@
+{
+ "base":"532a5e66dfd93e7e2e7f93ebfe339e9ca7a1bb97",
+ "orders":16,"loads":["reference","burst"],"edges":2,
+ "dev":[851001,8],"freeze":[852001,8],"test":[853001,64],"closed":[854001,64],
+ "workers":10,"sample_seed":855001,"run_order":856001,"bootstrap":857001,
+ "stride":8,"draws":5000,"sims":1,"budget_steps":5000000,"wall_s":1800,
+ "gate":{"bonus":0.01,"lift":0.05,"closed_pct":1.0,"p95_ms":50,"max_timeout":0.05}
+}

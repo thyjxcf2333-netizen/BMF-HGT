@@ -163,3 +163,7 @@
 - 60118afbc450be12c3b4573c35d7736d183aa7c1 为独立评估前权重与训练集冻结版本。离线与闭环两批原始数据和验收判断记录于 decision_info/records。
 - ba8947e88d2e53e62f3280255e6abf94ba18a201 保存离线和闭环结果及未通过验收的判断。后续在同批离线状态进行联合机会审查，未改预测器。最终标签 decision-information-v1，复验命令 bash decision_info/reproduce.sh，校验清单 decision_info/SHA256SUMS。
 - 完整备份 runs/jso_backups/decision-information-v1.bundle，报告与实验文件摘录 runs/jso_backups/decision-information-v1.zip，均附 .sha256。恢复可用 git clone -b codex/decision-information runs/jso_backups/decision-information-v1.bundle 新目录。按用户选择的公开方式上传本轮实验记录，不变更仓库可见性。
+
+## 联合调度技术审查 · 2026-12-23
+
+- 基准 532a5e66dfd93e7e2e7f93ebfe339e9ca7a1bb97，codex/decision-information，原工作树干净。执行前创建并验证 runs/jso_backups/pre-joint-532a5e6.bundle 及同名 .sha256。新分支 codex/joint-mechanism。
