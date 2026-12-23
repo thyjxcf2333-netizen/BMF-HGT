@@ -1,0 +1,26 @@
+{
+  "commit": "4358d8932867990887d3fff6b797f5e07dd07417",
+  "digests": {
+    "src/env/engine.py": "3af2b47b153ebde2edd06b4493a1544f511d2ba7412c4a3d03e8ee817386fc36",
+    "src/env/model.py": "eac5a6d5161eb587f78007bc514dbebedc8444cf0965d4b38dfa5a49b0a80f15",
+    "src/env/audit.py": "7afdf18202862ff473b565fe0ba42883521b03b240635531ab842b069884e79e",
+    "src/concurrency/dispatch.py": "e5356d7fa5b0ad3508e0d1e28680c676877aff59cae557228c95c132cbfd650f",
+    "src/concurrency/scenario.py": "26517167cf9601d893ed346379481344c4cfb7c3162736ce50259515c8fe1f8d",
+    "src/phase44/common.py": "05de0abddd60d8f1c2365fc51984af493edb2a27fc04fdc762b61d54d5d54e59",
+    "configs/phase44/scenarios.json": "3b7498c90b16f49821e271b8e760fe2170fb6ae5e20a220f16d1a0cb9e4aefa6",
+    "eft_study/base.py": "caa2aa5822165cc28f122a2d5b351dc316a138f2b64be9924142e224450ff697",
+    "eft_study/config.json": "42f31194c69ae89a6788015c0d95c16c4e8e0c193db5293f528abdd2847ab712",
+    "decision_info/records/joint.csv.gz": "6203b17d42518df46d6ae28d2676d89a9615d3988ebfb75373f00edeb96d019e",
+    "decision_info/records/opportunities.csv": "571ea6c753f52d66806f499ec01b6874317b5f10d78ac7952b6fd6eb8829206e",
+    "joint_study/config.json": "ba99b8968f4f9f53c71f5eea08b6cf355eef739c61274f04b60e5220cf588ec7",
+    "joint_study/protocol.md": "361f5d9b7005b40ecefa5f9e123e7c0230e0284e1aa8f6111eaa8ed71a9f173a",
+    "joint_study/common.py": "fefe8e947d7f418c6c3e55d535a05346efb59fef4a0ea4dbcbe90c66c9be8c21",
+    "joint_study/core.py": "ecab680282f855880e5d868ac49e427c498b29d0ab3e9438ca77bc8136a2ce8d",
+    "joint_study/preflight.py": "bc5e54a8c38fc56999196e2759489fb6d88c0ea0ee7757bd64d1538c324a6b22"
+  },
+  "inputs": "6bd53d0f999b80b10fc27d6d4a2f1f2b288ea7e2b8b1ed1e5b2e9cad21254384",
+  "steps": 78314,
+  "seconds": 1.5632384489872493,
+  "python": "3.10.12",
+  "cpu": "model name\t: Intel(R) Core(TM) Ultra 7 270K Plus"
+}
