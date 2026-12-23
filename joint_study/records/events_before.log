@@ -1,0 +1,6 @@
+positive 43 unique 43 {'queue_changes': 43, 'ready_C': 40, 'ready_M': 43, 'ready_L': 31, 'same_mapping': 0} other helped 43 own helped 8
+control 43 unique 37 {'queue_changes': 31, 'ready_C': 30, 'ready_M': 34, 'ready_L': 24, 'same_mapping': 9} other helped 8 own helped 5
+count exact 42 step distance median/max 1 15
+history verified event tables 433
+dev verified event tables 348
+freeze verified event tables 342
