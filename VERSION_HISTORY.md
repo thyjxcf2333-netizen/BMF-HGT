@@ -161,3 +161,5 @@
 - 3057d526debff0e57837ec5a3596a15d8cbc8118 预登记特征分组、训练预算、独立离线与闭环数据、联合动作空间抽查及停止规则。
 - 9d827e095dcb1fcbb3dfb15a6d009e2142b6c2c9 是训练时源码，decision_info/records/lock.json 记录 P1 与各模块哈希、场景清单及权重摘要。
 - 60118afbc450be12c3b4573c35d7736d183aa7c1 为独立评估前权重与训练集冻结版本。离线与闭环两批原始数据和验收判断记录于 decision_info/records。
+- ba8947e88d2e53e62f3280255e6abf94ba18a201 保存离线和闭环结果及未通过验收的判断。后续在同批离线状态进行联合机会审查，未改预测器。最终标签 decision-information-v1，复验命令 bash decision_info/reproduce.sh，校验清单 decision_info/SHA256SUMS。
+- 完整备份 runs/jso_backups/decision-information-v1.bundle，报告与实验文件摘录 runs/jso_backups/decision-information-v1.zip，均附 .sha256。恢复可用 git clone -b codex/decision-information runs/jso_backups/decision-information-v1.bundle 新目录。按用户选择的公开方式上传本轮实验记录，不变更仓库可见性。
