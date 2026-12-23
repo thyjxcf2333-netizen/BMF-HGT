@@ -1,0 +1,21 @@
+test_hidden (decision_info.test_info.Visible) ... ok
+test_mask (decision_info.test_info.Visible) ... ok
+test_new (decision_info.test_info.Visible) ... ok
+test_agv_and_machine_competition (tests.test_sim.Events) ... ok
+test_bandwidth_and_heterogeneity (tests.test_sim.Events) ... ok
+test_chain_and_local_safety (tests.test_sim.Events) ... ok
+test_empty_gap_and_downstream_release (tests.test_sim.Events) ... ok
+test_invalid_input (tests.test_sim.Events) ... ok
+test_no_cpu_reservation_and_busy_mask (tests.test_sim.Events) ... ok
+test_physical_only (tests.test_sim.Events) ... ok
+test_transfer_overlap_fifo_and_reward (tests.test_sim.Events) ... ok
+test_branch_midflight_and_overdue (tests.test_sim.Information) ... ok
+test_branch_reconstruction (tests.test_sim.Information) ... ok
+test_hidden_arrivals_and_unknown_durations (tests.test_sim.Information) ... ok
+test_reproducible_and_scalable (tests.test_sim.Information) ... ok
+test_reference_actions_and_task_times (tests.test_sim.Legacy) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 1.381s
+
+OK

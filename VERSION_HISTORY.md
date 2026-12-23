@@ -158,3 +158,4 @@
 ## 决策信息有效性验证 · 2026-12-23
 
 - 基准 132316d5e4b1c9bce0d98a14d14ab1cba6262060，执行前完整备份 runs/jso_backups/pre-decision-info-132316d.bundle 与同名 .sha256 已验证。分支 codex/decision-information。
+- 3057d526debff0e57837ec5a3596a15d8cbc8118 预登记特征分组、训练预算、独立离线与闭环数据、联合动作空间抽查及停止规则。
