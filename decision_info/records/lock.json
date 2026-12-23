@@ -1,0 +1,24 @@
+{
+  "commit": "9d827e095dcb1fcbb3dfb15a6d009e2142b6c2c9",
+  "source": {
+    "decision_info/config.json": "cab28c67c5ba57b56fe4342e0b4ca704538d267f9a132eabd496da80c027f6f0",
+    "decision_info/protocol.md": "c06d78df1adec407cced17afab42a9614fa050f755a3629c48ce0a118f326efc",
+    "decision_info/features.py": "4fdb2871d9e1c21cb98961a16e886b54609b0ca9e58fbd064f719b766fab3393",
+    "decision_info/study.py": "76994e7423202d50eefee880b0c1c0e4c44bf821cd3255574ee5035633762cb2",
+    "decision_info/model.py": "5ee3f59dabee239df669e6b5b58e80afca6e8ace13658f419d59e1d0102551e5",
+    "decision_info/analysis.py": "1a5659fa6fa55f0cdd3af64e05b317da3bb7fce914afe625f22a39039c6f6fd4",
+    "src/env/engine.py": "3af2b47b153ebde2edd06b4493a1544f511d2ba7412c4a3d03e8ee817386fc36",
+    "src/env/model.py": "eac5a6d5161eb587f78007bc514dbebedc8444cf0965d4b38dfa5a49b0a80f15",
+    "src/env/audit.py": "7afdf18202862ff473b565fe0ba42883521b03b240635531ab842b069884e79e",
+    "src/concurrency/scenario.py": "26517167cf9601d893ed346379481344c4cfb7c3162736ce50259515c8fe1f8d",
+    "src/concurrency/dispatch.py": "e5356d7fa5b0ad3508e0d1e28680c676877aff59cae557228c95c132cbfd650f",
+    "src/phase44/common.py": "05de0abddd60d8f1c2365fc51984af493edb2a27fc04fdc762b61d54d5d54e59",
+    "configs/phase44/scenarios.json": "3b7498c90b16f49821e271b8e760fe2170fb6ae5e20a220f16d1a0cb9e4aefa6",
+    "eft_study/base.py": "caa2aa5822165cc28f122a2d5b351dc316a138f2b64be9924142e224450ff697",
+    "eft_study/config.json": "42f31194c69ae89a6788015c0d95c16c4e8e0c193db5293f528abdd2847ab712",
+    "arrival_cf/experiment.py": "1047c06bf3b8f9d5e6a75519ee894c7211f95744b35c70835038ec130f7e7597"
+  },
+  "weights": "7853ed506b87c6bc4809d44a36ba8c705ace2e2adf2c774c7af45f3cd63e44f6",
+  "inputs": "9cb573a4cef2b1c80998eefde2c86b648676636ac0742191408ebbc30003747b",
+  "samples": 5230
+}
