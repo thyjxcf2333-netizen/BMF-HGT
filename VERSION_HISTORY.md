@@ -154,3 +154,7 @@
 - 5a77756c2358e5cd551fe4720e5fe6a5a624758c 绑定独立测试运行与冻结阈值，逐候选成本和原始扰动种子索引见 records/test_candidates.csv 与 test_effort.csv。测试前后模拟器、历史库、预测模块摘要一致。
 - 2aff99bf5d092dc683b5160647910f59a1f6890b 保存盲测结果及配对统计。最终标签 arrival-counterfactual-v1，分支 codex/arrival-counterfactual。验收未通过，未调整策略。运行 bash arrival_cf/reproduce.sh 可在新目录复验，阶段源码、报告和记录的校验值见 arrival_cf/SHA256SUMS。
 - 本地完整版本包 runs/jso_backups/arrival-counterfactual-v1.bundle，阶段文件摘录 runs/jso_backups/arrival-counterfactual-v1.zip，均附同名 .sha256。恢复时可用 git clone -b codex/arrival-counterfactual runs/jso_backups/arrival-counterfactual-v1.bundle 新目录。远端公开时按 AGENTS.md 保留本地版本，禁止向公开仓库同步。
+
+## 决策信息有效性验证 · 2026-12-23
+
+- 基准 132316d5e4b1c9bce0d98a14d14ab1cba6262060，执行前完整备份 runs/jso_backups/pre-decision-info-132316d.bundle 与同名 .sha256 已验证。分支 codex/decision-information。

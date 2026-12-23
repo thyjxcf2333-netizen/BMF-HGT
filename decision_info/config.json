@@ -1,0 +1,10 @@
+{
+ "base":"132316d5e4b1c9bce0d98a14d14ab1cba6262060",
+ "loads":["reference","burst"], "orders":16, "edges":2,
+ "train":[841001,96], "offline":[842001,48], "closed":[843001,64],
+ "model":{"seed":44401,"width":24,"epochs":24,"batch":128,"lr":0.003,"huber":0.5,"l2":0.0001},
+ "groups":{"G1":"T","G2":"TR","G3":"TM","G4":"TRM"},
+ "threshold":0.0, "bootstrap":844001, "draws":5000, "schedule":845001,
+ "audit_seed":846001,"audit_stride":8, "workers":10,
+ "gate":{"mae_reduction":0.10,"rank_gain":0.05,"flow_reduction":0.01}
+}
