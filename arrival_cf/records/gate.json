@@ -1,0 +1,34 @@
+{
+  "checks": {
+    "B": {
+      "mae_gain": false,
+      "ci": false,
+      "loads": false,
+      "ranking": false,
+      "harm_fpr": false,
+      "recall": true,
+      "harm_rate": false,
+      "net_gain": true,
+      "budget": true
+    },
+    "Bstep": {
+      "mae_gain": false,
+      "ci": false,
+      "loads": false,
+      "ranking": false,
+      "harm_fpr": false,
+      "recall": true,
+      "harm_rate": false,
+      "net_gain": true,
+      "budget": true
+    }
+  },
+  "passed": false,
+  "step_shortfall": [
+    0.00015483253453818513,
+    0.003575270518256013,
+    0.009669843901091268
+  ],
+  "freeze": "38488a9e0dfad648882d2307dd27b421bdc8c1b7f61ebdd1700c96acd128cd83",
+  "commit": "5a77756c2358e5cd551fe4720e5fe6a5a624758c"
+}

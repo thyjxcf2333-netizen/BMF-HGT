@@ -151,3 +151,4 @@
 - 基准 fefc5636acd1a09f914d928656cd8da25d3bf8cc。核对 GitHub 默认 main 最新提交、既有 runs/jso_backups/eft-selective-lookahead-v1.bundle 标签及 SHA-256，保留原始 P1 与全部历史结果。远端初查为 public，本阶段遵循私有仓库约束。
 - a19d04db849aa05eea6cb1f24d65a57a927ade22 预登记。arrival_cf/records/manifest.json 绑定历史生成时的版本、开发数据及依赖摘要。
 - a4918cc09c3f01536d247272af729e3160fc0063 为参数冻结集回放提交。records/freeze_run.json 记录代码 SHA-256，冻结阈值及原始表哈希见 records/frozen.json。
+- 5a77756c2358e5cd551fe4720e5fe6a5a624758c 绑定独立测试运行与冻结阈值，逐候选成本和原始扰动种子索引见 records/test_candidates.csv 与 test_effort.csv。测试前后模拟器、历史库、预测模块摘要一致。
