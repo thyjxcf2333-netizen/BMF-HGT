@@ -1,0 +1,75 @@
+{
+  "commit": "a19d04db849aa05eea6cb1f24d65a57a927ade22",
+  "config": {
+    "base": "fefc5636acd1a09f914d928656cd8da25d3bf8cc",
+    "date": "2026-12-23",
+    "development": [
+      831001,
+      64
+    ],
+    "freeze": [
+      832001,
+      12
+    ],
+    "test": [
+      833001,
+      32
+    ],
+    "orders": 16,
+    "tasks": 4,
+    "edges": 2,
+    "loads": {
+      "low": {
+        "initial": 1,
+        "pause": 10,
+        "interval": 10
+      },
+      "reference": {
+        "initial": 8,
+        "pause": 12,
+        "interval": 2
+      },
+      "burst": {
+        "initial": 16,
+        "pause": 12,
+        "interval": 2
+      }
+    },
+    "worlds": 4,
+    "arrival_rng": 834001,
+    "service_rng": 835001,
+    "order_rng": 836001,
+    "bootstrap": 837001,
+    "draws": 5000,
+    "workers": 10,
+    "margins": [
+      0,
+      0.0625,
+      0.125,
+      0.25
+    ],
+    "gate": {
+      "relative_mae": 0.02,
+      "recall_tolerance": 0.03,
+      "step_tolerance": 0.01
+    }
+  },
+  "upstream": {
+    "src/env/engine.py": "3af2b47b153ebde2edd06b4493a1544f511d2ba7412c4a3d03e8ee817386fc36",
+    "src/env/model.py": "eac5a6d5161eb587f78007bc514dbebedc8444cf0965d4b38dfa5a49b0a80f15",
+    "src/env/audit.py": "7afdf18202862ff473b565fe0ba42883521b03b240635531ab842b069884e79e",
+    "src/concurrency/scenario.py": "26517167cf9601d893ed346379481344c4cfb7c3162736ce50259515c8fe1f8d",
+    "src/concurrency/dispatch.py": "e5356d7fa5b0ad3508e0d1e28680c676877aff59cae557228c95c132cbfd650f",
+    "src/phase44/common.py": "05de0abddd60d8f1c2365fc51984af493edb2a27fc04fdc762b61d54d5d54e59",
+    "configs/phase44/scenarios.json": "3b7498c90b16f49821e271b8e760fe2170fb6ae5e20a220f16d1a0cb9e4aefa6",
+    "eft_study/base.py": "caa2aa5822165cc28f122a2d5b351dc316a138f2b64be9924142e224450ff697",
+    "eft_study/config.json": "42f31194c69ae89a6788015c0d95c16c4e8e0c193db5293f528abdd2847ab712",
+    "eft_study/README.md": "20169e08fab3c0c9ef07aca443e26ee44b5f2abf986eb7179a347f7c9dff1c7a",
+    "reports/action_value/README.md": "e6c22913fcad7946ba0c334535ad46d4d2ece2c200eec81763b0836f4cdab84f"
+  },
+  "data": {
+    "inputs.csv": "22d8c8d4c15a4b6dccf8c13f248c3354ff9ba520da101e94ecc0371dbbec9b15",
+    "development.csv": "61c0c70a2f8162d85e5e7c5d5b77e8022dc1cd8088507243a725550cb175c81a",
+    "development.json": "68cb09fe4635cc414fd08f4572879728ea7d0d45946dd9df727203a7b2b6bd75"
+  }
+}
