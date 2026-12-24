@@ -179,3 +179,4 @@
 ## 选择性联合调度 · 2026-12-24
 
 - 原分支 codex/joint-mechanism 干净，GitHub main 与起点 b61aaac189521331d49273850a6703553ebee4fb 一致。备份标签 selective-joint-base-b61aaac，已验证 runs/jso_backups/pre-selective-joint-b61aaac.bundle 和 .sha256。独立分支 codex/selective-joint-diagnosis，不合并 main。
+- 521b0ec9d4edfd24c59a98504d7606b2a36f4a2e 预登记与历史复算。6287877186db1fadcb93a6380f2787bfebab9d88 试跑版本，4 个独立场景共 34,636 步。原始复算脚本在试跑阶段补齐 sys 导入后通过，未更改决策、阈值或预算。
