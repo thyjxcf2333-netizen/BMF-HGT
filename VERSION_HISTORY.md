@@ -181,3 +181,4 @@
 - 原分支 codex/joint-mechanism 干净，GitHub main 与起点 b61aaac189521331d49273850a6703553ebee4fb 一致。备份标签 selective-joint-base-b61aaac，已验证 runs/jso_backups/pre-selective-joint-b61aaac.bundle 和 .sha256。独立分支 codex/selective-joint-diagnosis，不合并 main。
 - 521b0ec9d4edfd24c59a98504d7606b2a36f4a2e 预登记与历史复算。6287877186db1fadcb93a6380f2787bfebab9d88 试跑版本，4 个独立场景共 34,636 步。原始复算脚本在试跑阶段补齐 sys 导入后通过，未更改决策、阈值或预算。
 - 9379b7b7c82e9b73f7a068f1fb5f331ce858c895 试跑归档。封存入口同样补齐命令行 sys 导入，首次调用在生成摘要前终止，独立数据仍未运行。
+- 30dc6b17cfff4b14b7cd237c797f3bdba655c1dc 冻结统计与复算脚本，3f21897a319c2b7b82434ee887da0dd817ae2679 封存摘要后执行一次独立验证，records/run.log 留存原始运行与复核计数。

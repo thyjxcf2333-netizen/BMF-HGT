@@ -1,0 +1,4 @@
+load,case,step,time,arrived,seen,gap,dense,quiet,target,active,ready,remaining,free_cpu,free_m,legal,extra,base,forecast,D,alarm,hit,J,U,net,fixed_with,fixed_without,future_effect,steps,completed_U,completed_J,wait_U,wait_J,manufacture,logistics,own,others,deltas
+burst,862014,50,24,16,16,19,1,1,1,16,2,14,4,5,3,1,12.5.9,0.8125,0.375,1,1,6.5.6,12.5.9,0.375,0.375,0.375,0.0,84,31,37,73,63,5,0,-6,12,2 0 0 0 3 0 -6 2 2 0 0 0 3 0 0 0
+burst,862036,30,15,16,16,10,1,1,1,16,6,34,3,1,5,1,12.1.4,0.125,0.0,1,0,4.4.4,12.1.4,-0.1875,-0.1875,-0.1875,0.0,340,19,23,42,33,6,0,2,-5,-4 0 0 0 2 0 0 2 -4 0 0 0 -1 0 0 2
+burst,862010,37,19,16,16,14,1,1,1,16,6,27,5,0,7,2,10.4.9,0.1875,0.0,1,0,6.4.6,10.4.9,0.0,0.0,0.0,0.0,378,25,26,57,50,0,0,0,0,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0

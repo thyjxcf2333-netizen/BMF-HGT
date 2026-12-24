@@ -1,0 +1,9 @@
+test 32 cases 391038 steps reserved
+test 64 cases 727850 steps reserved
+test 96 cases 970292 steps reserved
+test 128 cases 1250767 steps reserved
+test 128 scenes 1250767 steps 17.777337090985384 s
+checked states, candidate branches, interventions, episodes, decisions 8192 9911 466 384 24576
+{'target': True, 'gap': False, 'flow': True, 'lower_cost': True, 'latency': True}
+checked states, candidate branches, interventions, episodes, decisions 8192 9911 466 384 24576
+All archived metrics, bounds, checks and examples reproduced.

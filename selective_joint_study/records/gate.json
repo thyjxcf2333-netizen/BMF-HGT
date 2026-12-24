@@ -1,0 +1,14 @@
+{
+  "commit": "3f21897a319c2b7b82434ee887da0dd817ae2679",
+  "numeric": {
+    "target": true,
+    "gap": false,
+    "flow": true,
+    "lower_cost": true,
+    "latency": true
+  },
+  "noninferiority": "not specified",
+  "decision": "stop",
+  "steps": 1285403,
+  "seconds": 19.06732548295986
+}
