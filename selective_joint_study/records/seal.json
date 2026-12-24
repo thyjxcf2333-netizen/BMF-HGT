@@ -1,0 +1,29 @@
+{
+  "commit": "30dc6b17cfff4b14b7cd237c797f3bdba655c1dc",
+  "inputs": "41a34fce5439036d986ded840e15e0e6dae9ab5be3f28da0a6a3ad3acf220a9f",
+  "code": {
+    "src/env/engine.py": "3af2b47b153ebde2edd06b4493a1544f511d2ba7412c4a3d03e8ee817386fc36",
+    "src/env/model.py": "eac5a6d5161eb587f78007bc514dbebedc8444cf0965d4b38dfa5a49b0a80f15",
+    "src/env/audit.py": "7afdf18202862ff473b565fe0ba42883521b03b240635531ab842b069884e79e",
+    "src/concurrency/dispatch.py": "e5356d7fa5b0ad3508e0d1e28680c676877aff59cae557228c95c132cbfd650f",
+    "src/concurrency/scenario.py": "26517167cf9601d893ed346379481344c4cfb7c3162736ce50259515c8fe1f8d",
+    "src/phase44/common.py": "05de0abddd60d8f1c2365fc51984af493edb2a27fc04fdc762b61d54d5d54e59",
+    "configs/phase44/scenarios.json": "3b7498c90b16f49821e271b8e760fe2170fb6ae5e20a220f16d1a0cb9e4aefa6",
+    "eft_study/base.py": "caa2aa5822165cc28f122a2d5b351dc316a138f2b64be9924142e224450ff697",
+    "eft_study/config.json": "42f31194c69ae89a6788015c0d95c16c4e8e0c193db5293f528abdd2847ab712",
+    "joint_study/core.py": "ecab680282f855880e5d868ac49e427c498b29d0ab3e9438ca77bc8136a2ce8d",
+    "joint_study/run.py": "d32b2782d733e96575406c2e7c5a2e1e4603333d69a51354ae9ad2babe4c5de5",
+    "joint_study/SHA256SUMS": "cfa88572e4821640051873c43f2459f416233229422527b685d00ea3e3baf6e1",
+    "selective_joint_study/policy.py": "416393fa6d36b50817f56136f87fcbda9aab244a0649da0a815a4bab850ffb62",
+    "selective_joint_study/common.py": "378f38fd70c39b5f938fab81f7d793e346de95c5398f173c03bc105efd2507ac",
+    "selective_joint_study/run.py": "d90be4dd488c96108ce3cabb6ba50b17136b550b5251ef5286843899d808e5e5",
+    "selective_joint_study/history.py": "dac20e7c7f36cead35ef7a9184df790d2e2413051ebcd04b92a8d79a7603048e",
+    "selective_joint_study/config.json": "a11aa368f71b5858201a42bc3d3c7a0f79dd7a50ef5ac73275117cd50cde206d",
+    "selective_joint_study/protocol.md": "e8d0880fb4e5030868de50b6bbfb1d883fb81707dde145bdc9ae9aca42cf02a3"
+  },
+  "analysis": {
+    "analysis.py": "e5108bc872fd4388ba0d99017c142ea8b076013095b48678bf0f43f0ac41f3bf",
+    "review.py": "dcd7cdd6d266de40bd84539d1ff0b86e07f1f8d1e5f148444fd70fb91a29f5ae",
+    "test_policy.py": "85c05cde274e74bf92d59708ce89192010928c3a0b82bf3fa3c46c5c75a32015"
+  }
+}
