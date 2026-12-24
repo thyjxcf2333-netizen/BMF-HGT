@@ -1,4 +1,5 @@
 """Paired scene bootstrap. A full ID, including both arrival regimes, is the resampling unit."""
+import sys
 from bisect import bisect_right
 from collections import Counter
 from statistics import mean
