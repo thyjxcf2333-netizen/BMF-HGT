@@ -182,3 +182,5 @@
 - 521b0ec9d4edfd24c59a98504d7606b2a36f4a2e 预登记与历史复算。6287877186db1fadcb93a6380f2787bfebab9d88 试跑版本，4 个独立场景共 34,636 步。原始复算脚本在试跑阶段补齐 sys 导入后通过，未更改决策、阈值或预算。
 - 9379b7b7c82e9b73f7a068f1fb5f331ce858c895 试跑归档。封存入口同样补齐命令行 sys 导入，首次调用在生成摘要前终止，独立数据仍未运行。
 - 30dc6b17cfff4b14b7cd237c797f3bdba655c1dc 冻结统计与复算脚本，3f21897a319c2b7b82434ee887da0dd817ae2679 封存摘要后执行一次独立验证，records/run.log 留存原始运行与复核计数。
+- 5e5ad0217df1c8866900f23299cf00869ff6f221 原始数据与未通过记录。结果标签 selective-joint-diagnosis-v1。仅推送独立分支及结果标签。执行 bash selective_joint_study/reproduce.sh verify 可复核归档和统计。
+- 本地 runs/jso_backups/selective-joint-diagnosis-v1.bundle、阶段资料 selective-joint-diagnosis-v1.zip 及同名 .sha256。恢复方式 git clone -b codex/selective-joint-diagnosis runs/jso_backups/selective-joint-diagnosis-v1.bundle 新目录。原始基准可从 pre-selective-joint-b61aaac.bundle 的 codex/joint-mechanism 恢复。
