@@ -175,3 +175,7 @@
 - 06f54d46c591272836adb6b22b7e38495aec649b 固定评分和统计脚本。b09d414e198081a0d205a61feb27df93933fee01 在测试前提交 sealed.json，E12 和 E13 使用同一冻结版本，各执行一次。
 - dea322c9846a8681c33b64bb7c55cf44be06cbbd 保存独立候选、逐事件记录、预算和 G2 判定。最终分支 codex/joint-mechanism、标签 joint-mechanism-v1。阶段完整性检查 bash joint_study/reproduce.sh verify。
 - 本地 runs/jso_backups/joint-mechanism-v1.bundle 与同名 .sha256、阶段资料 joint-mechanism-v1.zip 及 .sha256。完整恢复命令 git clone -b codex/joint-mechanism runs/jso_backups/joint-mechanism-v1.bundle 新目录。若需基准，在独立目录用 git clone -b codex/decision-information runs/jso_backups/pre-joint-532a5e6.bundle 基准目录。旧版本及原手册均未改动。
+
+## 选择性联合调度 · 2026-12-24
+
+- 原分支 codex/joint-mechanism 干净，GitHub main 与起点 b61aaac189521331d49273850a6703553ebee4fb 一致。备份标签 selective-joint-base-b61aaac，已验证 runs/jso_backups/pre-selective-joint-b61aaac.bundle 和 .sha256。独立分支 codex/selective-joint-diagnosis，不合并 main。

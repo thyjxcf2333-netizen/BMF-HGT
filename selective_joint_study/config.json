@@ -1,0 +1,8 @@
+{
+ "base":"b61aaac189521331d49273850a6703553ebee4fb",
+ "pilot":[861001,861002],"start":862001,"count":64,"n":16,
+ "loads":{"reference":{"initial":8,"interval":2,"pause":12},"burst":{"initial":16,"interval":2,"pause":12}},
+ "edges":2,"workers":8,"step_cap":5000000,"seconds":1800,"order_seed":863001,
+ "bootstrap":864001,"draws":5000,"limit_ms":50,"timeout":0.05,
+ "window":6,"dense":12,"quiet":2
+}

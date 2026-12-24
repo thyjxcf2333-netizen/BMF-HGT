@@ -1,0 +1,5 @@
+load,complete,alerts,hits,net,better,tie,worse
+reference,0,17,7,-1.0625,7,2,8
+reference,1,5,2,0.25,2,1,2
+burst,0,7,2,-2.8125,2,0,5
+burst,1,25,19,3.5,19,2,4
